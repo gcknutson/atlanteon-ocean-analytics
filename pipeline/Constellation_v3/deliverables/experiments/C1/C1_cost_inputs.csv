@@ -1,0 +1,11 @@
+item,low,high,unit,source,accessed
+node,11000,25000,USD per ATLANTEON node (PLANNING TARGET),"ATLANTEON market model (Greg Knutson, 2026-12-09)",2026-10-29 to 2026-12-10
+vessel_day_small,3000,35000,USD per deployment vessel day,Ocean News & Technology May 2011; Deep-Sea News 2011,2026-10-29 to 2026-12-10
+glider_unit,100000,300000,USD per glider,ONT May 2011; Beyond Tomorrow 2026 review,2026-10-29 to 2026-12-10
+glider_ops_year,30000,80000,USD per glider-year,Beyond Tomorrow 2026 review,2026-10-29 to 2026-12-10
+glider_ops_day_sens,1200,1200,USD per glider-day (sensitivity),ONT May 2011 (UNCW day rate),2026-10-29 to 2026-12-10
+argo_float,20000,40000,"USD per float, all-in","Argo FAQ, UCSD",2026-10-29 to 2026-12-10
+alamo_float,20000,20000,USD per ALAMO float,Navy SBIR N181-029,2026-10-29 to 2026-12-10
+flight_hour,6000,6000,USD per aircraft flight hour,HFIP 2009 report (low bound; no higher public figure confirmed),2026-10-29 to 2026-12-10
+sortie_hours,11,11,hours per sortie,US Air Force WC-130J fact sheet,2026-10-29 to 2026-12-10
+ship_day,15000,35000,USD per ship day,Mail & Guardian 2006 citing Scripps; Deep-Sea News 2011,2026-10-29 to 2026-12-10

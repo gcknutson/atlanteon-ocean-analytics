@@ -1,0 +1,226 @@
+[
+  {
+    "cut": "full",
+    "scene": "Opening",
+    "take": "Full_01.m4a.mp4",
+    "scene_start": 0.0,
+    "scene_len": 6,
+    "speech_in_take": [
+      2.04,
+      6.84
+    ],
+    "placed_at": 0.5,
+    "speech_len": 5.18,
+    "tempo": 1.0
+  },
+  {
+    "cut": "full",
+    "scene": "Blind spot",
+    "take": "Full_02.m4a.mp4",
+    "scene_start": 6.0,
+    "scene_len": 22,
+    "speech_in_take": [
+      3.07,
+      23.65
+    ],
+    "placed_at": 6.5,
+    "speech_len": 20.95,
+    "tempo": 1.0
+  },
+  {
+    "cut": "full",
+    "scene": "Too late",
+    "take": "Full_03.m4a.mp4",
+    "scene_start": 28.0,
+    "scene_len": 16,
+    "speech_in_take": [
+      2.62,
+      10.88
+    ],
+    "placed_at": 28.5,
+    "speech_len": 8.64,
+    "tempo": 1.0
+  },
+  {
+    "cut": "full",
+    "scene": "Drift",
+    "take": "Full_04.m4a.mp4",
+    "scene_start": 44.0,
+    "scene_len": 16,
+    "speech_in_take": [
+      0.0,
+      14.49
+    ],
+    "placed_at": 44.5,
+    "speech_len": 14.74,
+    "tempo": 1.0
+  },
+  {
+    "cut": "full",
+    "scene": "Hold vs drift",
+    "take": "Full_05.m4a.mp4",
+    "scene_start": 60.0,
+    "scene_len": 28,
+    "speech_in_take": [
+      2.22,
+      29.17
+    ],
+    "placed_at": 60.5,
+    "speech_len": 27.32,
+    "tempo": 1.0
+  },
+  {
+    "cut": "full",
+    "scene": "Tolerance",
+    "take": "Full_06.m4a.mp4",
+    "scene_start": 88.0,
+    "scene_len": 14,
+    "speech_in_take": [
+      2.1,
+      14.76
+    ],
+    "placed_at": 88.5,
+    "speech_len": 13.03,
+    "tempo": 1.0
+  },
+  {
+    "cut": "full",
+    "scene": "Cost",
+    "take": "Full_07.m4a.mp4",
+    "scene_start": 102.0,
+    "scene_len": 15,
+    "speech_in_take": [
+      2.21,
+      15.74
+    ],
+    "placed_at": 102.5,
+    "speech_len": 13.91,
+    "tempo": 1.0
+  },
+  {
+    "cut": "full",
+    "scene": "Seasons",
+    "take": "Full_08.m4a.mp4",
+    "scene_start": 117.0,
+    "scene_len": 10,
+    "speech_in_take": [
+      2.73,
+      10.1
+    ],
+    "placed_at": 117.5,
+    "speech_len": 7.74,
+    "tempo": 1.0
+  },
+  {
+    "cut": "full",
+    "scene": "Evidence",
+    "take": "Full_09.m4a.mp4",
+    "scene_start": 127.0,
+    "scene_len": 15,
+    "speech_in_take": [
+      2.31,
+      15.42
+    ],
+    "placed_at": 127.5,
+    "speech_len": 13.48,
+    "tempo": 1.0
+  },
+  {
+    "cut": "short",
+    "scene": "Opening",
+    "take": "Short_01.m4a.mp4",
+    "scene_start": 0.0,
+    "scene_len": 5,
+    "speech_in_take": [
+      1.08,
+      5.66
+    ],
+    "placed_at": 0.5,
+    "speech_len": 4.5,
+    "tempo": 1.1
+  },
+  {
+    "cut": "short",
+    "scene": "Blind spot",
+    "take": "Short_02.m4a.mp4",
+    "scene_start": 5.0,
+    "scene_len": 11.5,
+    "speech_in_take": [
+      0.95,
+      12.3
+    ],
+    "placed_at": 5.5,
+    "speech_len": 10.65,
+    "tempo": 1.1
+  },
+  {
+    "cut": "short",
+    "scene": "Too late",
+    "take": "Short_03.m4a.mp4",
+    "scene_start": 16.5,
+    "scene_len": 5,
+    "speech_in_take": [
+      1.91,
+      5.47
+    ],
+    "placed_at": 17.0,
+    "speech_len": 3.57,
+    "tempo": 1.1
+  },
+  {
+    "cut": "short",
+    "scene": "Hold vs drift",
+    "take": "Short_04.m4a.mp4",
+    "scene_start": 21.5,
+    "scene_len": 13,
+    "speech_in_take": [
+      1.87,
+      13.42
+    ],
+    "placed_at": 22.0,
+    "speech_len": 10.84,
+    "tempo": 1.1
+  },
+  {
+    "cut": "short",
+    "scene": "Tolerance",
+    "take": "Full_06.m4a.mp4",
+    "scene_start": 34.5,
+    "scene_len": 10.5,
+    "speech_in_take": [
+      4.17,
+      14.76
+    ],
+    "placed_at": 35.0,
+    "speech_len": 9.96,
+    "tempo": 1.1
+  },
+  {
+    "cut": "short",
+    "scene": "Cost",
+    "take": "Short_06.m4a.mp4",
+    "scene_start": 45.0,
+    "scene_len": 8,
+    "speech_in_take": [
+      1.69,
+      6.38
+    ],
+    "placed_at": 45.5,
+    "speech_len": 4.6,
+    "tempo": 1.1
+  },
+  {
+    "cut": "short",
+    "scene": "Evidence",
+    "take": "Short_07.m4a.mp4",
+    "scene_start": 53.0,
+    "scene_len": 7,
+    "speech_in_take": [
+      1.97,
+      6.44
+    ],
+    "placed_at": 53.5,
+    "speech_len": 4.4,
+    "tempo": 1.1
+  }
+]

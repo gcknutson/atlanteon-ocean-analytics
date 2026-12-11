@@ -1,0 +1,101 @@
+experiment,metric,value,ci_lo,ci_hi,n,n_clusters,unit,evidence_class,note
+C1,reduction_HOLD16,0.3050975575469176,0.1148499948706304,0.4200472220736926,,17.0,share,SIMULATED,vs operational analysis
+C1,reduction_HOLD36,0.35015632566724364,0.24840390470197962,0.46675707460555615,,17.0,share,SIMULATED,vs operational analysis
+C1,reduction_DRIFT16,0.092595958842839,-0.008687423690809765,0.2127180580797205,,17.0,share,SIMULATED,vs operational analysis
+C1,reduction_DRIFT36,0.09624660651864747,-0.05713141533804564,0.3054177843427926,,17.0,share,SIMULATED,vs operational analysis
+C1,reduction_DRIFT16_reseed,0.09637452362378096,-0.2307824883891668,0.28197530973287227,,17.0,share,SIMULATED,vs operational analysis
+C1,reduction_DRIFT36_reseed,0.23544436624639364,0.10084680914935601,0.36370859002124556,,17.0,share,SIMULATED,vs operational analysis
+C1,cost_ratio,3.693383453230771,,,,,ratio,MODELED,season_183d; pessimistic; Gliders (station holding); matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,1849289.244783644,,,,,USD,MODELED,season_183d; pessimistic; Gliders (station holding)
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,season_183d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,season_183d; pessimistic; Argo-type floats (drift); matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,season_183d; pessimistic; Argo-type floats (drift)
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,season_183d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,season_183d; pessimistic; Argo-type floats re-seeded every 30 d; matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,season_183d; pessimistic; Argo-type floats re-seeded every 30 d
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,season_183d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,0.8737043989004107,,,,,ratio,MODELED,season_183d; pessimistic; Aircraft ALAMO drops per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,437466.6666666666,,,,,USD,MODELED,season_183d; pessimistic; Aircraft ALAMO drops per storm
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,season_183d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,0.0976886459361609,,,,,ratio,MODELED,season_183d; pessimistic; Ship CTD survey per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,48913.02637672054,,,,,USD,MODELED,season_183d; pessimistic; Ship CTD survey per storm
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,season_183d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,10.785595303860628,,,,,ratio,MODELED,season_183d; central; Gliders (station holding); matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,3695872.979520154,,,,,USD,MODELED,season_183d; central; Gliders (station holding)
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,season_183d; central; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,season_183d; central; Argo-type floats (drift); matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,season_183d; central; Argo-type floats (drift)
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,season_183d; central; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,season_183d; central; Argo-type floats re-seeded every 30 d; matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,season_183d; central; Argo-type floats re-seeded every 30 d
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,season_183d; central; 16-node swath; price is a planning target
+C1,cost_ratio,1.2766505915493225,,,,,ratio,MODELED,season_183d; central; Aircraft ALAMO drops per storm; matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,437466.6666666666,,,,,USD,MODELED,season_183d; central; Aircraft ALAMO drops per storm
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,season_183d; central; 16-node swath; price is a planning target
+C1,cost_ratio,0.2379032461837393,,,,,ratio,MODELED,season_183d; central; Ship CTD survey per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,81521.71062786758,,,,,USD,MODELED,season_183d; central; Ship CTD survey per storm
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,season_183d; central; 16-node swath; price is a planning target
+C1,cost_ratio,30.018985894321283,,,,,ratio,MODELED,season_183d; optimistic; Gliders (station holding); matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,5542456.714256665,,,,,USD,MODELED,season_183d; optimistic; Gliders (station holding)
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,season_183d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,season_183d; optimistic; Argo-type floats (drift); matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,season_183d; optimistic; Argo-type floats (drift)
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,season_183d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,season_183d; optimistic; Argo-type floats re-seeded every 30 d; matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,season_183d; optimistic; Argo-type floats re-seeded every 30 d
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,season_183d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,2.3694015800110177,,,,,ratio,MODELED,season_183d; optimistic; Aircraft ALAMO drops per storm; matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,437466.6666666666,,,,,USD,MODELED,season_183d; optimistic; Aircraft ALAMO drops per storm
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,season_183d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,0.6181516411618834,,,,,ratio,MODELED,season_183d; optimistic; Ship CTD survey per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,114130.3948790146,,,,,USD,MODELED,season_183d; optimistic; Ship CTD survey per storm
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,season_183d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,3.449124283372052,,,,,ratio,MODELED,mission_90d; pessimistic; Gliders (station holding); matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,1726987.87492063,,,,,USD,MODELED,mission_90d; pessimistic; Gliders (station holding)
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,mission_90d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,mission_90d; pessimistic; Argo-type floats (drift); matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,mission_90d; pessimistic; Argo-type floats (drift)
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,mission_90d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,mission_90d; pessimistic; Argo-type floats re-seeded every 30 d; matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,mission_90d; pessimistic; Argo-type floats re-seeded every 30 d
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,mission_90d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,0.4296906879838086,,,,,ratio,MODELED,mission_90d; pessimistic; Aircraft ALAMO drops per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,215147.5409836065,,,,,USD,MODELED,mission_90d; pessimistic; Aircraft ALAMO drops per storm
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,mission_90d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,0.0480435963620463,,,,,ratio,MODELED,mission_90d; pessimistic; Ship CTD survey per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,24055.586742649444,,,,,USD,MODELED,mission_90d; pessimistic; Ship CTD survey per storm
+C1,atlanteon_cost_usd,500703.2895991305,,,,,USD,MODELED,mission_90d; pessimistic; 16-node swath; price is a planning target
+C1,cost_ratio,10.131260772463188,,,,,ratio,MODELED,mission_90d; central; Gliders (station holding); matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,3471653.8014379623,,,,,USD,MODELED,mission_90d; central; Gliders (station holding)
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,mission_90d; central; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,mission_90d; central; Argo-type floats (drift); matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,mission_90d; central; Argo-type floats (drift)
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,mission_90d; central; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,mission_90d; central; Argo-type floats re-seeded every 30 d; matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,mission_90d; central; Argo-type floats re-seeded every 30 d
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,mission_90d; central; 16-node swath; price is a planning target
+C1,cost_ratio,0.6278609466636013,,,,,ratio,MODELED,mission_90d; central; Aircraft ALAMO drops per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,215147.5409836065,,,,,USD,MODELED,mission_90d; central; Aircraft ALAMO drops per storm
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,mission_90d; central; 16-node swath; price is a planning target
+C1,cost_ratio,0.1170015964838062,,,,,ratio,MODELED,mission_90d; central; Ship CTD survey per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,40092.64457108241,,,,,USD,MODELED,mission_90d; central; Ship CTD survey per storm
+C1,atlanteon_cost_usd,342667.5000680994,,,,,USD,MODELED,mission_90d; central; 16-node swath; price is a planning target
+C1,cost_ratio,28.25256675996629,,,,,ratio,MODELED,mission_90d; optimistic; Gliders (station holding); matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,5216319.727955295,,,,,USD,MODELED,mission_90d; optimistic; Gliders (station holding)
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,mission_90d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,mission_90d; optimistic; Argo-type floats (drift); matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,mission_90d; optimistic; Argo-type floats (drift)
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,mission_90d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,,,,,,ratio,MODELED,mission_90d; optimistic; Argo-type floats re-seeded every 30 d; matched N nan; lower cost at equal performance: False
+C1,option_cost_usd,,,,,,USD,MODELED,mission_90d; optimistic; Argo-type floats re-seeded every 30 d
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,mission_90d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,1.1652794655791892,,,,,ratio,MODELED,mission_90d; optimistic; Aircraft ALAMO drops per storm; matched N 16.0; lower cost at equal performance: True
+C1,option_cost_usd,215147.5409836065,,,,,USD,MODELED,mission_90d; optimistic; Aircraft ALAMO drops per storm
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,mission_90d; optimistic; 16-node swath; price is a planning target
+C1,cost_ratio,0.3040090038501066,,,,,ratio,MODELED,mission_90d; optimistic; Ship CTD survey per storm; matched N 16.0; lower cost at equal performance: False
+C1,option_cost_usd,56129.70239951537,,,,,USD,MODELED,mission_90d; optimistic; Ship CTD survey per storm
+C1,atlanteon_cost_usd,184631.71053706837,,,,,USD,MODELED,mission_90d; optimistic; 16-node swath; price is a planning target
+C1,glider_3season_amortized_pessimistic,1.5630466073900864,,,,,ratio,MODELED,sensitivity
+C1,glider_dayrate_ops_central,19.75170536663973,,,,,ratio,MODELED,sensitivity
+C1,atlanteon_two_deployments_pessimistic_vs_glider,3.074940163190338,,,,,ratio,MODELED,sensitivity
+C1,ship_days_16_stations,2.8772368456894437,,,,,days,MODELED,transit plus 12 stations per day

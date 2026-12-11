@@ -1,0 +1,260 @@
+{
+  "experiment": "C1",
+  "evidence": "MODELED economics; performance SIMULATED (Exp 11, B2); ATLANTEON price is a planning target",
+  "target_reduction_HOLD16": 0.3050975575469176,
+  "performance": {
+    "HOLD16": {
+      "reduction": 0.3050975575469176,
+      "ci95": [
+        0.1148499948706304,
+        0.4200472220736926
+      ]
+    },
+    "HOLD36": {
+      "reduction": 0.35015632566724364,
+      "ci95": [
+        0.24840390470197962,
+        0.46675707460555615
+      ]
+    },
+    "DRIFT16": {
+      "reduction": 0.092595958842839,
+      "ci95": [
+        -0.008687423690809765,
+        0.2127180580797205
+      ]
+    },
+    "DRIFT36": {
+      "reduction": 0.09624660651864747,
+      "ci95": [
+        -0.05713141533804564,
+        0.3054177843427926
+      ]
+    },
+    "DRIFT16_reseed": {
+      "reduction": 0.09637452362378096,
+      "ci95": [
+        -0.2307824883891668,
+        0.28197530973287227
+      ]
+    },
+    "DRIFT36_reseed": {
+      "reduction": 0.23544436624639364,
+      "ci95": [
+        0.10084680914935601,
+        0.36370859002124556
+      ]
+    }
+  },
+  "ship_days_16_stations": 2.8772368456894437,
+  "transit_days_mean": 1.5439035123561105,
+  "passages_per_field_season": 1.1333333333333333,
+  "ports": {
+    "R2": "Gulfport, MS",
+    "R3": "Norfolk, VA",
+    "RC": "Kingston, Jamaica"
+  },
+  "primary": [
+    {
+      "horizon": "season_183d",
+      "case": "pessimistic",
+      "option": "Gliders (station holding)",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 500703.2895991305,
+      "option_cost": 1849289.2447836436,
+      "cost_ratio": 3.6933834532307714,
+      "lower_cost_equal_perf": true
+    },
+    {
+      "horizon": "season_183d",
+      "case": "pessimistic",
+      "option": "Argo-type floats (drift)",
+      "matched_N": NaN,
+      "reached_target": false,
+      "option_perf_16": 0.092595958842839,
+      "option_perf_36": 0.09624660651864747,
+      "atl_cost": 500703.2895991305,
+      "option_cost": NaN,
+      "cost_ratio": NaN,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "pessimistic",
+      "option": "Argo-type floats re-seeded every 30 d",
+      "matched_N": NaN,
+      "reached_target": false,
+      "option_perf_16": 0.09637452362378096,
+      "option_perf_36": 0.23544436624639364,
+      "atl_cost": 500703.2895991305,
+      "option_cost": NaN,
+      "cost_ratio": NaN,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "pessimistic",
+      "option": "Aircraft ALAMO drops per storm",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 500703.2895991305,
+      "option_cost": 437466.6666666666,
+      "cost_ratio": 0.8737043989004107,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "pessimistic",
+      "option": "Ship CTD survey per storm",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 500703.2895991305,
+      "option_cost": 48913.02637672054,
+      "cost_ratio": 0.09768864593616099,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "central",
+      "option": "Gliders (station holding)",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 342667.5000680994,
+      "option_cost": 3695872.979520154,
+      "cost_ratio": 10.785595303860628,
+      "lower_cost_equal_perf": true
+    },
+    {
+      "horizon": "season_183d",
+      "case": "central",
+      "option": "Argo-type floats (drift)",
+      "matched_N": NaN,
+      "reached_target": false,
+      "option_perf_16": 0.092595958842839,
+      "option_perf_36": 0.09624660651864747,
+      "atl_cost": 342667.5000680994,
+      "option_cost": NaN,
+      "cost_ratio": NaN,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "central",
+      "option": "Argo-type floats re-seeded every 30 d",
+      "matched_N": NaN,
+      "reached_target": false,
+      "option_perf_16": 0.09637452362378096,
+      "option_perf_36": 0.23544436624639364,
+      "atl_cost": 342667.5000680994,
+      "option_cost": NaN,
+      "cost_ratio": NaN,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "central",
+      "option": "Aircraft ALAMO drops per storm",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 342667.5000680994,
+      "option_cost": 437466.6666666666,
+      "cost_ratio": 1.2766505915493225,
+      "lower_cost_equal_perf": true
+    },
+    {
+      "horizon": "season_183d",
+      "case": "central",
+      "option": "Ship CTD survey per storm",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 342667.5000680994,
+      "option_cost": 81521.71062786758,
+      "cost_ratio": 0.23790324618373937,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "optimistic",
+      "option": "Gliders (station holding)",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 184631.71053706834,
+      "option_cost": 5542456.714256665,
+      "cost_ratio": 30.018985894321283,
+      "lower_cost_equal_perf": true
+    },
+    {
+      "horizon": "season_183d",
+      "case": "optimistic",
+      "option": "Argo-type floats (drift)",
+      "matched_N": NaN,
+      "reached_target": false,
+      "option_perf_16": 0.092595958842839,
+      "option_perf_36": 0.09624660651864747,
+      "atl_cost": 184631.71053706834,
+      "option_cost": NaN,
+      "cost_ratio": NaN,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "optimistic",
+      "option": "Argo-type floats re-seeded every 30 d",
+      "matched_N": NaN,
+      "reached_target": false,
+      "option_perf_16": 0.09637452362378096,
+      "option_perf_36": 0.23544436624639364,
+      "atl_cost": 184631.71053706834,
+      "option_cost": NaN,
+      "cost_ratio": NaN,
+      "lower_cost_equal_perf": false
+    },
+    {
+      "horizon": "season_183d",
+      "case": "optimistic",
+      "option": "Aircraft ALAMO drops per storm",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 184631.71053706834,
+      "option_cost": 437466.6666666666,
+      "cost_ratio": 2.3694015800110177,
+      "lower_cost_equal_perf": true
+    },
+    {
+      "horizon": "season_183d",
+      "case": "optimistic",
+      "option": "Ship CTD survey per storm",
+      "matched_N": 16.0,
+      "reached_target": true,
+      "option_perf_16": 0.3050975575469176,
+      "option_perf_36": 0.35015632566724364,
+      "atl_cost": 184631.71053706834,
+      "option_cost": 114130.3948790146,
+      "cost_ratio": 0.6181516411618834,
+      "lower_cost_equal_perf": false
+    }
+  ],
+  "sensitivity": {
+    "glider_3season_amortized_pessimistic": 1.5630466073900864,
+    "glider_dayrate_ops_central": 19.75170536663973,
+    "atlanteon_two_deployments_pessimistic_vs_glider": 3.074940163190338
+  },
+  "seed": 20261029
+}

@@ -1,0 +1,416 @@
+{
+  "experiment": "X1",
+  "label": "EXPLORATORY; SIMULATED nodes on MODELED ocean; drift trajectories MEASURED",
+  "n_entries": 17,
+  "ndraw": 50,
+  "rmse_gofs": 1.5040681626999084,
+  "rmse_hold16": 1.0451806398760866,
+  "breakpoints_ring_km": {
+    "R90": 48.286432066652026,
+    "R75": 60.590521716208535,
+    "R50": 115.50763346308258
+  },
+  "breakpoints_disk_km": {
+    "R90": 74.45666142546993,
+    "R75": 95.33913172738505,
+    "R50": 142.29854464428922
+  },
+  "drift_crossing_of_R75": {
+    "arm": "DRIFT_20",
+    "drift_days": 20.0,
+    "median_km": 70.33200870837703
+  },
+  "curve": [
+    {
+      "arm": "HOLD16",
+      "kind": "RING",
+      "distance_km": 0.0,
+      "rmse": 1.0451806398760866,
+      "gain_retained": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "rel_reduction_vs_gofs": 0.30509755754691753,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "HOLD16",
+      "kind": "DISK",
+      "distance_km": 0.0,
+      "rmse": 1.0451806398760866,
+      "gain_retained": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "rel_reduction_vs_gofs": 0.30509755754691753,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "RING_5",
+      "kind": "RING",
+      "distance_km": 5.0,
+      "rmse": 1.0468257252136377,
+      "gain_retained": 0.9964150575996752,
+      "ci95": [
+        0.9875902800145078,
+        1.019114104119529
+      ],
+      "rel_reduction_vs_gofs": 0.30400380037663205,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DISK_5",
+      "kind": "DISK",
+      "distance_km": 5.0,
+      "rmse": 1.0435809798279458,
+      "gain_retained": 1.003485952370849,
+      "ci95": [
+        0.999562465873413,
+        1.0187856292496962
+      ],
+      "rel_reduction_vs_gofs": 0.3061611131009884,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "RING_10",
+      "kind": "RING",
+      "distance_km": 10.0,
+      "rmse": 1.0453996877569531,
+      "gain_retained": 0.9995226545286771,
+      "ci95": [
+        0.9702876409768966,
+        1.1265158153491213
+      ],
+      "rel_reduction_vs_gofs": 0.3049519206095108,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DISK_10",
+      "kind": "DISK",
+      "distance_km": 10.0,
+      "rmse": 1.045259859147893,
+      "gain_retained": 0.9998273666903843,
+      "ci95": [
+        0.9827187151287989,
+        1.060168937756752
+      ],
+      "rel_reduction_vs_gofs": 0.30504488754580256,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "RING_25",
+      "kind": "RING",
+      "distance_km": 25.0,
+      "rmse": 1.01286152361448,
+      "gain_retained": 1.0704292765746317,
+      "ci95": [
+        0.9314494315193773,
+        1.6008435236255765
+      ],
+      "rel_reduction_vs_gofs": 0.326585357809634,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DISK_25",
+      "kind": "DISK",
+      "distance_km": 25.0,
+      "rmse": 1.0283652507299892,
+      "gain_retained": 1.0366438142458565,
+      "ci95": [
+        0.9596326290391428,
+        1.3541477496523457
+      ],
+      "rel_reduction_vs_gofs": 0.3162774957725313,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "RING_50",
+      "kind": "RING",
+      "distance_km": 50.0,
+      "rmse": 1.0968244384999988,
+      "gain_retained": 0.8874586994518491,
+      "ci95": [
+        0.8067201404418772,
+        1.0326009967237322
+      ],
+      "rel_reduction_vs_gofs": 0.27076148162652314,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DISK_50",
+      "kind": "DISK",
+      "distance_km": 50.0,
+      "rmse": 1.0598360201753414,
+      "gain_retained": 0.9680632408371639,
+      "ci95": [
+        0.8694852272659592,
+        1.2829717723243275
+      ],
+      "rel_reduction_vs_gofs": 0.2953537303303721,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "RING_75",
+      "kind": "RING",
+      "distance_km": 75.0,
+      "rmse": 1.2457266450492375,
+      "gain_retained": 0.5629735061457632,
+      "ci95": [
+        -0.3635667478531951,
+        0.9249251249620376
+      ],
+      "rel_reduction_vs_gofs": 0.17176184168869693,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DISK_75",
+      "kind": "DISK",
+      "distance_km": 75.0,
+      "rmse": 1.0917632847350494,
+      "gain_retained": 0.8984878809249145,
+      "ci95": [
+        0.8405710529526043,
+        1.0011372986556546
+      ],
+      "rel_reduction_vs_gofs": 0.2741264579556971,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "RING_100",
+      "kind": "RING",
+      "distance_km": 100.0,
+      "rmse": 1.2513605016145202,
+      "gain_retained": 0.5506963003271913,
+      "ci95": [
+        -0.21361072951180946,
+        0.8432513848083286
+      ],
+      "rel_reduction_vs_gofs": 0.1680160961799498,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DISK_100",
+      "kind": "DISK",
+      "distance_km": 100.0,
+      "rmse": 1.1755171498954393,
+      "gain_retained": 0.7159728614600137,
+      "ci95": [
+        0.3127757767304513,
+        0.9174954420865492
+      ],
+      "rel_reduction_vs_gofs": 0.21844157130132777,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "RING_150",
+      "kind": "RING",
+      "distance_km": 150.0,
+      "rmse": 1.3263683992697597,
+      "gain_retained": 0.3872403466902978,
+      "ci95": [
+        -0.9432008980263,
+        0.6196527918134362
+      ],
+      "rel_reduction_vs_gofs": 0.11814608395883143,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DISK_150",
+      "kind": "DISK",
+      "distance_km": 150.0,
+      "rmse": 1.2926692318713127,
+      "gain_retained": 0.4606770075763358,
+      "ci95": [
+        -0.6005861802295869,
+        0.7518192238483754
+      ],
+      "rel_reduction_vs_gofs": 0.14055142982956287,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "RING_200",
+      "kind": "RING",
+      "distance_km": 200.0,
+      "rmse": 1.3076299877581175,
+      "gain_retained": 0.4280747790503957,
+      "ci95": [
+        -0.8741261561686203,
+        0.6339694637313896
+      ],
+      "rel_reduction_vs_gofs": 0.13060456953571212,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DISK_200",
+      "kind": "DISK",
+      "distance_km": 200.0,
+      "rmse": 1.2746395544052074,
+      "gain_retained": 0.4999669785809022,
+      "ci95": [
+        -0.603301747345433,
+        0.6760511813188147
+      ],
+      "rel_reduction_vs_gofs": 0.15253870401914532,
+      "drift_days": NaN,
+      "distance_q25": NaN,
+      "distance_q75": NaN
+    },
+    {
+      "arm": "DRIFT_5",
+      "kind": "DRIFT",
+      "distance_km": 24.091938804879703,
+      "rmse": 1.1333194577574186,
+      "gain_retained": 0.8079293650457986,
+      "ci95": [
+        0.21509145418321587,
+        0.9778813914189886
+      ],
+      "rel_reduction_vs_gofs": 0.2464972759459051,
+      "drift_days": 5.0,
+      "distance_q25": 15.194978653113585,
+      "distance_q75": 45.64451196839585
+    },
+    {
+      "arm": "DRIFT_10",
+      "kind": "DRIFT",
+      "distance_km": 48.49980585125814,
+      "rmse": 1.20037712299026,
+      "gain_retained": 0.6617984246789879,
+      "ci95": [
+        -0.2008226925379615,
+        0.8298845305405085
+      ],
+      "rel_reduction_vs_gofs": 0.20191308295795687,
+      "drift_days": 10.0,
+      "distance_q25": 23.631837210098826,
+      "distance_q75": 77.58460074165656
+    },
+    {
+      "arm": "DRIFT_20",
+      "kind": "DRIFT",
+      "distance_km": 70.33200870837703,
+      "rmse": 1.3302523343296486,
+      "gain_retained": 0.3787765404922372,
+      "ci95": [
+        -1.1480057189278035,
+        0.7335597394488241
+      ],
+      "rel_reduction_vs_gofs": 0.11556379736025268,
+      "drift_days": 20.0,
+      "distance_q25": 37.06260980879596,
+      "distance_q75": 111.56336479309114
+    },
+    {
+      "arm": "DRIFT_30",
+      "kind": "DRIFT",
+      "distance_km": 98.1075504388374,
+      "rmse": 1.2592921863267037,
+      "gain_retained": 0.5334117059163977,
+      "ci95": [
+        -0.5040545500848037,
+        0.7111375863722106
+      ],
+      "rel_reduction_vs_gofs": 0.1627426086420276,
+      "drift_days": 30.0,
+      "distance_q25": 45.75898497892993,
+      "distance_q75": 169.84456989856764
+    },
+    {
+      "arm": "DRIFT_45",
+      "kind": "DRIFT",
+      "distance_km": 120.17041241374224,
+      "rmse": 1.2782864869721327,
+      "gain_retained": 0.49201964424397493,
+      "ci95": [
+        -0.12951205319952663,
+        0.6992728813322588
+      ],
+      "rel_reduction_vs_gofs": 0.15011399172394005,
+      "drift_days": 45.0,
+      "distance_q25": 71.91037778305143,
+      "distance_q75": 204.30959560502035
+    },
+    {
+      "arm": "DRIFT_60",
+      "kind": "DRIFT",
+      "distance_km": 133.97148948409713,
+      "rmse": 1.3003310818366032,
+      "gain_retained": 0.4439804325242569,
+      "ci95": [
+        -0.27190517343570036,
+        0.6757333986334836
+      ],
+      "rel_reduction_vs_gofs": 0.1354573455617748,
+      "drift_days": 60.0,
+      "distance_q25": 81.35649673614326,
+      "distance_q75": 237.1658164247678
+    },
+    {
+      "arm": "DRIFT_90",
+      "kind": "DRIFT",
+      "distance_km": 168.68846007688992,
+      "rmse": 1.2748585326550625,
+      "gain_retained": 0.49948978484831247,
+      "ci95": [
+        -0.2448924608535542,
+        0.6526694751644025
+      ],
+      "rel_reduction_vs_gofs": 0.1523931133768555,
+      "drift_days": 90.0,
+      "distance_q25": 104.43379776783198,
+      "distance_q75": 285.9690947715959
+    },
+    {
+      "arm": "DRIFT_FULL",
+      "kind": "DRIFT",
+      "distance_km": 183.90641153388725,
+      "rmse": 1.373790172921914,
+      "gain_retained": 0.28389961221066223,
+      "ci95": [
+        -0.06883998397235,
+        0.6434295525401666
+      ],
+      "rel_reduction_vs_gofs": 0.0866170782739901,
+      "drift_days": 108.25,
+      "distance_q25": 92.27061635836735,
+      "distance_q75": 315.7318807707556
+    }
+  ],
+  "seed": 20261029
+}

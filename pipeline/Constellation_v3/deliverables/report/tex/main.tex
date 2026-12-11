@@ -1,0 +1,443 @@
+% ATLANTEON Systems Technical Report ATL-TR-2026-01 (data-room edition). Build: xelatex main.tex (twice).
+\documentclass[11pt,letterpaper]{article}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+\usepackage[letterpaper,top=0.95in,bottom=0.95in,left=1.05in,right=1.05in,headheight=14pt]{geometry}
+\usepackage{xcolor,graphicx,booktabs,tabularx,array,enumitem,microtype,ragged2e,fancyhdr,lastpage,float,multicol,tikz}
+\usepackage[labelfont={sf,bf,color=navy},textfont={sf},font=small,labelsep=period,justification=raggedright,singlelinecheck=false]{caption}
+\usepackage{titlesec}
+\usepackage[breakable,skins]{tcolorbox}
+\usepackage[hidelinks]{hyperref}
+\usepackage[round,authoryear]{natbib}
+\definecolor{navy}{HTML}{0B2A3F}
+\definecolor{teal}{HTML}{008F83}
+\definecolor{amber}{HTML}{C2741A}
+\definecolor{muted}{HTML}{5B6B78}
+\definecolor{rule}{HTML}{C9D1D6}
+\definecolor{tint}{HTML}{EEF5F4}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\linespread{1.08}
+\titleformat{\section}{\sffamily\Large\bfseries\color{navy}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\sffamily\large\bfseries\color{navy}}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}[runin]{\sffamily\normalsize\bfseries\color{navy}}{}{0em}{}[.]
+\titlespacing*{\section}{0pt}{1.4em}{0.5em}
+\titlespacing*{\subsection}{0pt}{1.1em}{0.35em}
+\titlespacing*{\subsubsection}{0pt}{0.7em}{0.6em}
+\setlist{itemsep=0.25em,topsep=0.3em,leftmargin=1.4em}
+\newcommand{\lab}[1]{\textsf{\scriptsize\bfseries\color{muted}\MakeUppercase{#1}}}
+\newcommand{\ev}[1]{\textsf{\footnotesize\color{teal}[#1]}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\scriptsize\color{muted}ATLANTEON Systems \quad Technical Report ATL-TR-2026-01}
+\fancyhead[R]{\sffamily\scriptsize\color{muted}Holding station where storms grow}
+\fancyfoot[L]{\sffamily\scriptsize\color{muted}Proprietary. Shared for evaluation under the terms of the ATLANTEON data room.}
+\fancyfoot[R]{\sffamily\scriptsize\color{muted}\thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height \headrulewidth\hfill}}
+\newtcolorbox{keybox}[1][]{enhanced,breakable,colback=tint,colframe=tint,arc=2pt,left=9pt,right=9pt,top=7pt,bottom=7pt,boxrule=0pt,#1}
+\newtcolorbox{notebox}[1][]{enhanced,colback=white,colframe=rule,arc=2pt,left=8pt,right=8pt,top=6pt,bottom=6pt,boxrule=0.5pt,#1}
+
+\begin{document}
+
+%% ---------------------------------------------------------------- COVER
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+\fill[navy] (current page.north west) rectangle ([yshift=-6.35in]current page.north east);
+\node[anchor=north west,inner sep=0] at ([xshift=1.05in,yshift=-0.75in]current page.north west) {\includegraphics[width=1.55in]{logo_white.png}};
+\node[anchor=north east,inner sep=0,align=right,text=white] at ([xshift=-1.05in,yshift=-0.85in]current page.north east)
+  {\sffamily\scriptsize\bfseries TECHNICAL REPORT\\[2pt]\sffamily\scriptsize ATL-TR-2026-01\\[2pt]\sffamily\scriptsize December 2026};
+\node[anchor=north west,inner sep=0,text width=6.3in,align=left,text=white] at ([xshift=1.05in,yshift=-2.55in]current page.north west)
+  {\sffamily\fontsize{30}{34}\selectfont\bfseries Holding Station\\Where Storms Grow\par\vspace{14pt}
+   \rmfamily\fontsize{14}{18}\selectfont\color{white!85!navy} Evidence for persistent, station-keeping ocean sensing beneath \mbox{Atlantic} hurricanes\par\vspace{6pt}
+   \sffamily\fontsize{10}{13}\selectfont\color{white!70!navy} Constellation research program, phase 3: pre-registered experiments on real ocean data with labelled simulation};
+\node[anchor=south west,inner sep=0,text width=6.3in,align=left,text=white] at ([xshift=1.05in,yshift=-6.05in]current page.north west)
+  {\sffamily\small\bfseries Greg Knutson\\[1pt]\sffamily\footnotesize\color{white!75!navy} Principal Investigator, ATLANTEON Systems, Houston, Texas};
+\end{tikzpicture}
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=north west,inner sep=0,text width=6.4in] at ([xshift=1.05in,yshift=-6.75in]current page.north west) {%
+
+\sffamily\small
+\lab{The finding in one sentence}\par\vspace{3pt}
+{\rmfamily\large Beneath Atlantic storms the upper ocean is rarely profiled in the 48\,h before they pass; in a controlled simulation on 17 real storm passages, the same sensors had 23.4\% lower upper-ocean temperature error when they held station than when they drifted, and in an exploratory follow-on kept a gain indistinguishable from holding station as long as they stayed within about 25\,km of their station points.\par}
+\vspace{16pt}
+\begin{tabularx}{6.4in}{@{}XXX@{}}
+\lab{Evidence classes} & \lab{Method standard} & \lab{Status}\\[2pt]
+\footnotesize MEASURED, PUBLISHED-DERIVED, MODELED and SIMULATED results, each labelled. No hardware results. &
+\footnotesize Pre-registered decision rules, cluster bootstrap intervals, independent number check, full reproduction package. &
+\footnotesize Final. The blind-spot share (A1) includes the full World Ocean Database release. \\
+\end{tabularx}
+\vspace{14pt}
+
+{\color{rule}\rule{6.4in}{0.4pt}}\par
+\scriptsize\color{muted} Proprietary and confidential. Prepared for prospective investors and government agencies evaluating ATLANTEON Systems. It implies no affiliation with, or endorsement by, any agency or institution named. Station keeping, endurance and node price are design and planning targets, not measured performance. This report contains no forecast-improvement, hardware, submarine or counter-UUV claims.
+};
+\end{tikzpicture}
+\null\newpage
+
+%% ---------------------------------------------------------------- EXECUTIVE SUMMARY
+\thispagestyle{fancy}
+{\sffamily\color{teal}\footnotesize\bfseries EXECUTIVE SUMMARY}\par\vspace{-2pt}
+{\sffamily\LARGE\bfseries\color{navy} Sensors that hold station keep their value}\par\vspace{4pt}
+
+{\small Hurricanes draw their energy from heat stored in the upper ocean, yet the water beneath them is rarely measured when it matters. ATLANTEON is developing low-cost autonomous nodes that profile the water column and return to a fixed station, deployed in arrays. This report tests that design with eight pre-registered experiments and one exploratory follow-on, on public data from NOAA, the US Navy, Copernicus Marine, Argo and the IOOS glider network.\par}
+
+\vspace{2pt}
+\begin{tikzpicture}
+\def\w{1.22in}
+\foreach \i/\big/\lbl/\cls in {0/94.6\%/{of Atlantic tropical-cyclone track points (2010 to 2024) had no subsurface profile within 50\,km in the prior 48\,h}/MEASURED,
+  1/62.5\%/{of rapid intensifications began within 48\,h of the first advisory}/PUBLISHED-DERIVED,
+  2/23.4\%/{lower error with the same 16 sensors holding station than drifting on real float tracks}/SIMULATED,
+  3/25\,km/{a node within this distance of its station keeps the full gain; 48\,km keeps 90\%}/{SIMULATED, EXPLORATORY},
+  4/{3.7--10.8$\times$}/{glider cost for the same gain; drifting floats did not reach it at 16 or 36}/MODELED}{
+  \node[anchor=north west,inner sep=0,text width=\w] at (\i*1.29in,0) {%
+    {\sffamily\fontsize{17}{19}\selectfont\bfseries\color{teal}\big}\par\vspace{3pt}
+    {\sffamily\scriptsize\raggedright\color{navy}\lbl\par}\vspace{3pt}
+    {\sffamily\tiny\bfseries\color{muted}\cls}};}
+\end{tikzpicture}
+
+\vspace{4pt}
+\begin{keybox}
+\sffamily\small
+{\bfseries\color{navy} Bottom line.} The results favour ATLANTEON's station-keeping concept. Sensors placed at the point of need and held there carry the value; sensors that drift lose most of it. Holding station beat all six drifting alternatives tested (15\% to 28\% lower error, every interval excluding zero). A node within about 25\,km of its station point keeps the full gain (exploratory): the design target for the triangle path's lateral excursion. The triangle path itself was not simulated and is still to be shown in hardware.
+\end{keybox}
+
+\begin{multicols}{2}
+\footnotesize
+{\sffamily\bfseries\color{navy} What was found} \par{\sffamily\tiny\color{muted}1 measured; 2 published-derived; 3, 6 simulated; 4, 5 simulated, exploratory; 7 modeled}
+\begin{enumerate}[leftmargin=1.2em]
+\item \textbf{The gap is measured.} Of 5,706 tropical-cyclone track points checked against 1.31 million subsurface profiles, 94.6\% were blind, including all 91 rapid-intensification onsets.
+\item \textbf{Sensors must already be there.} Most rapid intensification begins within two days of the first advisory; in one published case, aircraft-dropped floats went in about 24\,h ahead of the storm.
+\item \textbf{Position is the product.} Held on station, 16 sensors cut the Navy analysis's departure from the reference ocean by 30.5\%; drifting, by 9.3\%, which is not established.
+\item \textbf{The tolerance is generous (exploratory).} The full gain holds to about 25\,km from station, 90\% to about 48\,km, 75\% to about 61\,km.
+\item \textbf{Drifters fall off within days (exploratory).} After 5 days adrift, profilers kept 81\% of the gain and after 10 days 66\%; from 20 days on, about half or less.
+\item \textbf{Simple and dense beats agile.} Moving sensors cooperatively gave no established gain; the gain grows with node count.
+\item \textbf{The economics favour holding station.} Gliders cost 3.7 to 10.8 times as much for the same gain.
+\end{enumerate}
+\columnbreak
+{\sffamily\bfseries\color{navy} How it was established}
+\begin{itemize}[leftmargin=1.1em]
+\item Every experiment was written down and frozen before its test data were analysed; changes are logged with UTC times.
+\item Sensor experiments use an observing system simulation experiment with different models for truth (Copernicus GLORYS12) and background (Navy GOFS 3.1), a design that reduces, but does not remove, identical-twin optimism.
+\item Intervals resample whole storms 2,000 times; verdicts follow rules fixed in advance.
+\item An independent review checked every reported number against the source files; the corrections it raised are applied.
+\end{itemize}
+{\sffamily\bfseries\color{navy} What remains to be proven}
+\begin{itemize}[leftmargin=1.1em]
+\item That a buoyancy-engine node holds station within the 25\,km tolerance against real currents (Gulf floats drifted a median 89\,km in 30 days, \textsc{measured}).
+\item That the gain holds against real measurements, not only a model ocean (next phase, B3).
+\item No result here is a hurricane forecast improvement.
+\end{itemize}
+\end{multicols}
+\newpage
+
+%% ---------------------------------------------------------------- CONTENTS + ABSTRACT
+\begin{notebox}
+\sffamily\small{\bfseries\color{navy} Abstract.}\ \rmfamily
+The upper-ocean heat that fuels hurricane intensification is poorly observed where and when storms pass. We tested whether persistent, station-keeping profiling sensors address that gap better than today's drifting platforms, and at what cost. Using IBTrACS tracks and 1.31 million Argo, glider and World Ocean Database profiles, 94.6\% (95\% CI 93.5 to 95.6) of Atlantic tropical-cyclone track points from 2010 to 2024 had no profile reaching 100\,m within 50\,km in the prior 48\,h. In 62.5\% (53.9 to 71.1) of storms that rapidly intensified, intensification began within 48\,h of the first advisory. Real Argo floats were a median 172\,km from their deployment points after 90 days. In an observing system simulation experiment over 17 storm-field passages (2019 to 2023 seasons), 16 sensors assimilated by optimal interpolation into the Navy GOFS 3.1 analysis reduced 20 to 150\,m temperature error by 30.5\% when held on station but only 9.3\% when moved along real float trajectories; holding station was 23.4\% better than drifting (interval excludes zero; 15 of 17 passages). An exploratory follow-on found the gain intact within about 25\,km of station and halved beyond about 116\,km. Modeled costs put 16 gliders at 3.7 to 10.8 times the cost of a 16-node field for the same gain. All sensor results are simulated against a reanalysis truth; a real-measurement test is the next step.
+\end{notebox}
+
+{\sffamily\small\bfseries\color{navy} Contents}\par\vspace{-2pt}
+{\small\renewcommand{\contentsname}{}\setcounter{tocdepth}{1}\makeatletter\@starttoc{toc}\makeatother}
+
+%% ---------------------------------------------------------------- 1 INTRODUCTION
+\section{Introduction}
+Rapid intensification, an increase in maximum sustained wind of at least 30 knots in 24 hours, is among the hardest hurricane behaviours to anticipate and among the most dangerous near landfall. It depends on the heat stored in the upper ocean: warm, deep layers sustain a storm, while shallow ones are mixed and cooled beneath it \citep{leipper1972}. Satellites see the sea surface; they do not see the heat content and stratification below it, which must be measured in the water.
+
+Today's in-water observing platforms each trade something away. Argo floats \citep{argo2000} profile every ten days and drift with the currents. Gliders hold station but are expensive to operate in numbers. Aircraft-deployed floats and probes arrive only when a storm is already forecast, and ships provide snapshots. ATLANTEON's design is a low-cost autonomous node that profiles vertically under buoyancy control and returns to a fixed station along a triangle path, deployed in arrays.
+
+This report asks four questions, each tested by pre-registered experiments:
+\begin{enumerate}
+\item \textbf{The gap.} How often is the ocean beneath Atlantic tropical cyclones measured when it matters, and how much time is there to put sensors in place? (A1, A2, A3)
+\item \textbf{The point of need.} Do sensors that hold station improve the ocean analysis more than the same sensors drifting, and how far from station can they be before the gain breaks? (B1, B2, X1, B4)
+\item \textbf{Scale and cost.} What does the same gain cost by other means? (C1)
+\item \textbf{Seasons.} How often would persistent fields meet storms, and with what gain? (C2)
+\end{enumerate}
+It builds on the program's second phase (v2), whose results are carried forward unchanged and summarised in Section~\ref{sec:v2}.
+
+%% ---------------------------------------------------------------- 2 APPROACH
+\section{Approach}
+\subsection{Pre-registration and evidence classes}
+Each experiment's question, data, method, metric and verdict rule were written down and frozen, with a SHA-256 hash, before any test data were analysed. Later changes are logged with UTC timestamps (eleven deviations, D1 to D11; Appendix~\ref{app:dev}). The excursion follow-on X1 was added after the main hold-versus-drift result was seen and is labelled exploratory throughout. Every number carries one label: \textsc{measured} (instrument data), \textsc{published-derived} (computed from published records), \textsc{modeled} (ocean models and economics) or \textsc{simulated} (sensors that do not yet exist).
+
+\begin{table}[H]
+\centering\small
+\caption{Verdict rules, fixed in advance.}
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\toprule
+Verdict & Rule \\
+\midrule
+Improvement established & at least 10\% better and the 95\% interval excludes zero \\
+Substantial improvement & established and at least 25\% better \\
+Worse & interval entirely on the wrong side of zero \\
+No established improvement & anything else \\
+Descriptive & a measured gap with a precision target; no pass or fail \\
+Non-inferiority at lower cost & equal performance within 2 points, and cheaper in the case least favourable to ATLANTEON \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Data}
+Eight public datasets were used: IBTrACS v04r01 best tracks \citep{knapp2010}; Argo profiles and trajectories \citep{argo2000}; IOOS Glider DAC profiles; World Ocean Database casts \citep{boyer2018}; Global Drifter Program six-hourly tracks \citep{lumpkin2019}; PIRATA mooring temperatures \citep{bourles2008}; Navy GOFS 3.1 analyses \citep{chassignet2009}; and Copernicus GLORYS12V1 reanalysis \citep{lellouche2021}. Raw files are hashed and listed in data manifests. Costs come from cited public sources (C1).
+
+\subsection{Methods}
+Table~\ref{tab:methods} lists the methods and the safeguard attached to each.
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Methods, where they are used and the safeguard that keeps each honest.}
+\label{tab:methods}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.35in}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.5in}>{\raggedright\arraybackslash}p{1.5in}@{}}
+\toprule
+Method & What it does & Used in & Safeguard \\
+\midrule
+Ingestion and quality control & Official servers; keeps quality-flagged positions and profiles reaching at least 100\,m & A1, A3, B1, B2 & Raw-file hashes; counts per source \\
+Great-circle space-time matching & Distance from each six-hourly track point to every profile in the prior 48\,h & A1 & Repeated at 25 and 100\,km, 24 and 72\,h \\
+Event detection & Mixed-layer depth (0.2\,$^{\circ}$C threshold); cooling of at least 1\,$^{\circ}$C or deepening of at least 20\,m within 3 days; sampling schedules replayed at every phase & A3 & Definitions fixed before values were read \\
+Trajectory statistics & Distance from deployment at fixed days, with censoring & B1 & Pre-existing deployments excluded \\
+Observing system simulation experiment & GLORYS12 as truth, GOFS 3.1 as background, simulated sensors sample the truth \citep{halliwell2014} & B2, B4, C1, C2, X1 & Reproduced the v2 result exactly before new runs \\
+Gaussian-process regression (optimal interpolation) & Blends sensor innovations into the background: Gaussian covariance, 150\,km length scale, noise ratio 0.01, up to 12 sensors within 450\,km, 14 depths 20 to 150\,m \citep{bretherton1976,rasmussen2006} & B2, B4, C2, X1 & Settings fixed by prior work, never tuned on test storms \\
+Monte Carlo drift & Real Argo or drifter tracks, chained end to start, 50 random draws & B2, X1 & Real trajectories only \\
+Skill scores & RMS error 20 to 150\,m against verification profiles; Heidke skill \citep{heidke1926} & B2, B4, C2, X1 & Verification points never used in the estimate \\
+Cluster bootstrap & 2,000 resamples of whole storms, passages or moorings \citep{efron1993} & All & Seed 20261029; power checked in advance \\
+Cost model & Season cost in three cases with sensitivity runs & C1 & Every input cited in the data room cost table \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{The estimator}
+At each verification point the analysis is the Navy value plus a correction, $\hat{x} = x_b + \mathbf{k}^{\top}(\mathbf{K}+\lambda\mathbf{I})^{-1}\mathbf{d}$, where $\mathbf{d}$ holds the sensor-minus-background differences at nearby sensors, $\mathbf{K}$ their mutual correlations, $\mathbf{k}$ their correlations with the point, and $\lambda$ the noise ratio. This is the posterior mean of Gaussian-process regression, known in geostatistics as kriging and in oceanography as optimal interpolation.
+
+\subsubsection{Truth and background from different models}
+The background (GOFS 3.1, HYCOM-based) and the truth (GLORYS12, NEMO-based) come from different ocean models with different data assimilation. This ``non-identical twin'' design reduces the over-optimism that arises when a model is scored against itself \citep{halliwell2014}. It does not remove it: both systems assimilate many of the same satellite and Argo observations, so their errors are partly shared and the gains here may be somewhat optimistic.
+
+\subsection{Machine learning}
+The core estimator is a machine-learning method: Gaussian-process regression learns how the ocean field varies from the correlation between observations and returns an estimate with its uncertainty \citep{rasmussen2006}. Its settings were fixed from prior work rather than fitted to the storms being scored, which prevents leakage between training and test data. Supervised learning was tested head to head in v2 (Exp 1): ridge regression and gradient-boosted decision trees (scikit-learn) were trained to predict marine-mammal dive positions 60\,s ahead, with training, validation and test sets split by encounter and the test set scored once. The best model reached a median error of 51.4\,m against 54.5\,m for a constant-velocity rule, 5.7\% better with an interval excluding zero but below the pre-registered 10\% bar: no established improvement. No deep learning or neural networks were used, and none of the conclusions depends on a learned model.
+
+\subsection{Software and reproducibility}
+Python 3.13 with NumPy, pandas, SciPy and scikit-learn; matplotlib for figures. Every run is scripted and seeded; a reproduction guide lists the commands in order, and a manifest records the SHA-256 of every output and script.
+
+%% ---------------------------------------------------------------- 3 RESULTS
+\section{Results}
+\subsection{The gap beneath the storm}
+\subsubsection{A1, the blind spot beneath storms \ev{measured}}
+Of 5,706 six-hourly track points from 274 Atlantic tropical cyclones (2010 to 2024; depressions, storms and hurricanes), 94.6\% (93.5 to 95.6) had no profile reaching 100\,m within 50\,km in the prior 48\,h; all 91 rapid-intensification onsets were blind, also at 24 and 72\,h (Fig.~\ref{fig:map}). At 100\,km the shares were 85.5\% of track points and 91.2\% of onsets. Across the named regions the shares ranged from 91.3\% (Caribbean) to 95.8\% (Main Development Region). The profiles came from Argo, IOOS gliders and the full World Ocean Database (1.31 million after cross-source duplicates were counted once). Ship and aircraft XBT and AXBT probes covered 2.4\% of track points, Argo 2.1\% and gliders 0.6\%: XBT and AXBT probes are the largest single source, yet none reached a rapid-intensification onset. An interim run without the main archive release gave 97.2\%.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{fig_map_blind_spot.pdf}
+\caption{Western Atlantic track points, 2010 to 2024, by whether a subsurface profile was taken within 50\,km in the prior 48\,h, with rapid-intensification onsets circled and the three simulation fields outlined. Statistics in the text cover the whole basin. Land outline from GLORYS12 and GOFS 3.1 model land masks. \textsc{measured} (IBTrACS; Argo; IOOS gliders; World Ocean Database).}
+\label{fig:map}
+\end{figure}
+
+\subsubsection{A2, little time to insert sensors \ev{published-derived}}
+Of 128 storms that rapidly intensified (2000 to 2024), 62.5\% (53.9 to 71.1) began within 48\,h of the first advisory, 35.2\% within 24\,h; the median was 33\,h (Fig.~\ref{fig:a2}). For 12.5\% intensification was already under way at the first advisory. In one published case, profiling floats were dropped from aircraft about 450\,km and 24\,h ahead of Hurricane Teddy (2020) \citep{davis2022}; typical lead times were not established here, and no result depends on them. The first advisory is approximated by the first best-track point.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth]{fig_a2_lead_time.pdf}
+\caption{Time from the first advisory to the start of rapid intensification and to first landfall. \textsc{published-derived}.}
+\label{fig:a2}
+\end{figure}
+
+\subsubsection{A3, what sparse sampling misses \ev{measured, exploratory}}
+In daily records from eight PIRATA moorings over 120 mooring-seasons (2000 to 2024), 307 rapid cooling or mixing events were found. A ten-day sampling schedule never registered about seven in ten of them (69\%; visible 31\%, 27 to 35), and registered the rest 4.5 days late on average. This measure was added after the pre-registered one, whose result (1.1\%) was largely forced by its definition (D5).
+
+\subsection{The point of need}
+\subsubsection{B1, measured drift of existing platforms \ev{measured}}
+Across 230 Argo floats and 603 surface drifters deployed from 2010 to 2024, floats were a median 86\,km from their deployment point after 30 days and 172\,km after 90 days; 78\% were more than 100\,km away at 90 days. Drifters were 273\,km away after 30 days and 561\,km after 90 days (Fig.~\ref{fig:b1}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_b1_drift.pdf}
+\caption{(a) Median distance from deployment after 30 days (bars) and 90 days (marks). (b) Share of a 183-day season spent inside a 6 by 8 degree box around the start point; station keeping is shown as its design target. \textsc{measured} (Argo; Global Drifter Program).}
+\label{fig:b1}
+\end{figure}
+
+\subsubsection{B2, holding station versus drifting \ev{simulated, pre-registered}}
+Over 17 storm-field passages in the Gulf of Mexico, off Cape Hatteras and in the Caribbean (2019 to 2023), 16 sensors held on station cut 20 to 150\,m temperature error from 1.504\,$^{\circ}$C (Navy analysis alone) to 1.045\,$^{\circ}$C, a 30.5\% reduction. The same 16 sensors moved from 15 May along real Argo trajectories reached 1.365\,$^{\circ}$C, a 9.3\% reduction that is not established. Holding station was 23.4\% better than drifting (interval for the RMSE difference $-0.61$ to $-0.10$\,$^{\circ}$C; 15 of 17 passages better): \textbf{improvement established}. The pre-registered minimum detectable effect at 80\% power was about 22\%; the median gain per passage was 15.6\% (Fig.~\ref{fig:b2}, Table~\ref{tab:b2}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.66\textwidth]{fig_b2_hold_vs_drift.pdf}
+\caption{RMS temperature error, 20 to 150\,m, for the Navy analysis alone and with 16 sensors drifting or holding station, overall and by field. \textsc{simulated} sensors on a \textsc{modeled} ocean; drift tracks \textsc{measured}.}
+\label{fig:b2}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{Holding station against drifting alternatives (B2). Intervals are for the difference in RMS error ($^{\circ}$C); passages better out of 17 in brackets.}
+\label{tab:b2}
+\begin{tabularx}{\textwidth}{@{}Xrrl@{}}
+\toprule
+Comparison & Lower error & 95\% interval & Verdict \\
+\midrule
+16 held vs 16 drifting floats (primary) & 23.4\% & $-0.61$ to $-0.10$ & Established (15) \\
+36 held vs 36 drifting floats & 28.1\% & $-0.56$ to $-0.16$ & Substantial (14) \\
+16 held vs 16 surface drifters & 25.0\% & $-0.58$ to $-0.17$ & Established (15) \\
+16 held vs 16 floats re-seeded every 30 days & 23.1\% & $-0.54$ to $-0.05$ & Established (14) \\
+\midrule
+16 held vs Navy analysis alone & 30.5\% & $-0.80$ to $-0.15$ & Substantial (14) \\
+16 drifting vs Navy analysis alone & 9.3\% & $-0.24$ to $0.01$ & Not established (12) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{X1, how far from station before the gain breaks \ev{simulated, exploratory}}
+Each of the 16 nodes was placed a set distance from its station point in a random direction, or anywhere within that radius, or moved by real Argo tracks for 5 to 90 days before the storm; 50 draws each (Fig.~\ref{fig:x1}). The share of the station-keeping gain retained was 100\% at 5 and 10\,km and 107\% at 25\,km, indistinguishable from exact station holding. These are independent random offsets; a common current displacement behaves more like the drift arm, and the tolerance scales with the fixed 150\,km covariance length. It fell to 90\% at about 48\,km, 75\% at about 61\,km and 50\% at about 116\,km. Nodes anywhere within a radius did better than nodes pinned at its edge (90\% out to about 74\,km). In the first 20 to 30 days adrift, drifting profilers fell below both curves: 81\% after 5 days (median 24\,km from start), 66\% after 10 days and 38\% after 20 days. A likely reason, not tested here, is that currents carry drifting nodes the same way and open gaps, whereas wander around a station point stays balanced. After a month or more adrift the drift points lie close to the exact-distance curve (28\% to 53\%), once the nodes have spread far from station. Intervals beyond 50\,km are wide, so the break points are estimates.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_x1_excursion.pdf}
+\caption{Share of the station-keeping gain retained against each node's distance from its station point when the storm passes. Bars on the solid curve are 95\% bootstrap intervals (clipped at 0 and 125\%); drift points are placed at the median node distance after each period adrift; ``15 May'' marks nodes adrift from 15 May until the storm. \textsc{simulated}, \textsc{exploratory}; drift tracks \textsc{measured}.}
+\label{fig:x1}
+\end{figure}
+
+\subsubsection{B4, decision skill \ev{simulated, secondary}}
+We also asked whether the field better identifies ocean warm and deep enough to support rapid intensification (heat potential at least 50\,kJ\,cm$^{-2}$ and the 26\,$^{\circ}$C layer at least 50\,m deep). Heidke skill was 0.68 for the Navy analysis, 0.69 with held sensors and 0.70 with drifting sensors (held minus Navy 0.012, interval $-0.18$ to $0.17$). The hit rate rose from 81\% to 90\% but false alarms rose from 2\% to 8\%. Most verification points (71\%) were already favourable, leaving little to gain: \textbf{no gain shown}.
+
+\subsection{Scale and cost}
+\subsubsection{C1, cost of the same gain \ev{modeled}}
+A 16-node field at the planning price (\$25K falling to \$11K per node) plus about 2.9 vessel days costs \$0.18M to \$0.50M per season. Sixteen gliders holding station cost 3.7 times as much in the case least favourable to ATLANTEON and 10.8 times in the central case; amortising gliders over three seasons narrows the case least favourable to ATLANTEON to 1.6 times. Node cost assumes season-long endurance (months), a design target. Drifting floats do not reach the gain at 16 or 36 floats. Per-storm options cost less per season but deliver one snapshot per storm, and only if on time (Fig.~\ref{fig:c1}, Table~\ref{tab:c1}).
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.88\textwidth]{fig_c1_cost.pdf}
+\caption{Season cost for one 6 by 8 degree field (dot central, bar low to high). *One snapshot per storm, if on time. A mark without a bar is a single value. \textsc{modeled}; ATLANTEON price is a planning target.}
+\label{fig:c1}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{Cost relative to the ATLANTEON field for the same 30.5\% gain (C1).}
+\label{tab:c1}
+\begin{tabularx}{\textwidth}{@{}Xll@{}}
+\toprule
+Alternative & Worst case / central & Verdict \\
+\midrule
+16 gliders holding station & 3.7$\times$ / 10.8$\times$ & Lower cost at equal performance \\
+16 drifting Argo-type floats & gain not reached (9.3\%) & Field ahead on performance \\
+Floats re-seeded every 30 days & gain not reached (9.6\%) & Field ahead on performance \\
+Aircraft float drops, one sortie per storm & 0.9$\times$ / 1.3$\times$ & Not cheaper in the worst case \\
+Ship CTD survey, one per storm & 0.1$\times$ / 0.2$\times$ & Cheaper; snapshot only \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsubsection{C2, two persistent fields through five seasons \ev{simulated, descriptive}}
+Fields in the Gulf of Mexico and the Caribbean would have been crossed by 12 of 74 eligible storms from 2019 to 2023: 13 passages, 2.6 per season. Pooled error was 31.8\% lower than the Navy analysis, and every season with a passage improved (Fig.~\ref{fig:c2}); 2023 had no passage through these two fields.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.5\textwidth]{fig_c2_seasons.pdf}
+\caption{Error reduction against the Navy analysis by season for two fixed 16-node fields; $n$ = passages. \textsc{simulated}.}
+\label{fig:c2}
+\end{figure}
+
+
+%% ---------------------------------------------------------------- 4 DISCUSSION
+\section{Discussion: what the evidence means for ATLANTEON}
+\begin{enumerate}
+\item \textbf{The gap is real, and it is measured.} About one tropical-cyclone track point in twenty had a subsurface profile nearby, most often from ship and aircraft XBT and AXBT probes, and no rapid-intensification onset did.
+\item \textbf{Sensors have to be in place before the storm.} With most rapid intensification starting within two days of the first advisory, the ocean must be measured by sensors already there.
+\item \textbf{Position is the product.} The same sensors lose most of their value when they drift; held in place they deliver a substantial gain over the operational analysis.
+\item \textbf{The station-keeping tolerance is generous (exploratory).} Full value within about 25\,km, 90\% within about 48\,km. This is the design target for the triangle path's lateral excursion. The triangle path itself was not simulated: held nodes sit exactly on station and X1 offsets are fixed.
+\item \textbf{Drifting profilers fall off within days (exploratory).} They kept 81\% of the gain after 5 days and 66\% after 10; a drifter's value is front-loaded, a station-keeping node's is not.
+\item \textbf{Vertical profiling is where the information is (v2, simulated).} In v2, profiling sensors beat surface-only sensors by 19.9\%, satellite fusion misled below 50\,m, and regular full-depth profiling beat adaptive triggering.
+\item \textbf{Simple and dense beats agile (v2, simulated).} Cooperative repositioning gave no established gain over fixed nodes, while the gain grew with node count (21.6\% at 320 nodes, 49.9\% at 2,000; v2 Exp 10, imported). That favours low-cost arrays.
+\item \textbf{The economics favour holding station.} Gliders cost 3.7 to 10.8 times as much for the same gain; drifting floats did not reach it at 16 or 36.
+\end{enumerate}
+
+\subsubsection{Relevance to operational users}
+Coupled hurricane models start their ocean from analyses such as the Navy's GOFS, whose departure from a reference ocean this study reduced in simulation. A better ocean analysis is an input to hurricane forecasts, not evidence of better forecasts; that link has not been tested here. The same point-of-need logic applies to other persistent ocean monitoring missions, but only hurricane-season upper-ocean temperature was measured in this phase.
+
+\subsection{Carried forward from phase 2}\label{sec:v2}
+\begin{table}[H]
+\centering\small
+\caption{Phase 2 results carried forward unchanged.}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.65in}X>{\raggedright\arraybackslash}p{0.8in}l@{}}
+\toprule
+Result & What it shows & Label & Verdict \\
+\midrule
+Exp 11: regional fields vs Navy analysis & 16 nodes per field, 30.5\% lower 20 to 150\,m error (reproduced exactly in phase 3) & \textsc{simulated} & Substantial \\
+Exp 10 (imported): basin scaling & 0.5\% at 20 nodes, 21.6\% at 320, 49.9\% at 2,000 & \textsc{simulated} & Imported \\
+Exp 9: hurricane-season fields & field plus satellite 17.4\% better than satellite plus 2 dropped floats & \textsc{simulated} & Established \\
+Exp 4B: Hurricane Fiona 2022 & glider measured a 21\% drop in heat potential; satellite-only estimate worse than climatology & \textsc{measured}; \textsc{modeled} & Worse for satellite \\
+Exp 3: nearby in-water sensors & 37\% lower sound-speed error than climatology; benefit fades beyond about 100\,km & \textsc{modeled} & Established \\
+Exp 1: machine learning for marine-mammal dive positions & 5.7\% better than constant velocity, below the 10\% bar & \textsc{published-derived} & Not established \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%% ---------------------------------------------------------------- 5 LIMITATIONS
+\section{Limitations}
+\begin{itemize}
+\item \textbf{Model truth.} B2, B4, C1, C2 and X1 score sensors against GLORYS12 reanalysis, not measurements. Gains against real measurements could be larger or smaller.
+\item \textbf{Sample size.} 17 storm-field passages from 16 storms in three fields (2019 to 2023 seasons; nine in 2020). The high-error Cape Hatteras field weights the pooled result; the median passage gain was 15.6\%. Simulated sensors are nearly noise-free (noise ratio 0.01). C2 reuses 13 of these passages and is not independent; planned 2024 additions were withdrawn before any value was computed (D6).
+\item \textbf{Analysis method.} Optimal interpolation, not the four-dimensional data assimilation an operational centre runs.
+\item \textbf{Design and planning targets.} Station keeping, endurance and the \$11K to \$25K node price are targets; several cost sources date from 2006 to 2011 and are used as published.
+\item \textbf{Exploratory results.} X1 and the quoted A3 measure were added after earlier results were seen and are labelled as such.
+\item \textbf{A1 depth threshold.} Only profiles reaching 100\,m count; shallower aircraft probes are excluded.
+\item \textbf{A3 setting.} Open tropical Atlantic moorings; most events are mixing events not tied to a storm.
+\end{itemize}
+
+\section{Next steps}
+\begin{enumerate}
+\item \textbf{Real-measurement check (B3):} real hurricane-season glider profiles as held-out truth for a lagged Navy analysis corrected by the other real profiles.
+\item \textbf{First measured ATLANTEON data point:} a tank or harbour test of station keeping and repeated profiling, scored against the X1 tolerance and the B1 drift metrics.
+\item \textbf{Sea trial against currents:} station-keeping performance in a current regime such as the Gulf of Mexico Loop Current.
+\item \textbf{Other missions:} marine-mammal and ambient-noise acoustics (D1) and bottom temperature for offshore wind and fisheries (D2).
+\end{enumerate}
+
+\section*{Data and code availability}
+All inputs are public datasets cited below; the analysis code, frozen pre-registrations, data manifests with SHA-256 hashes, metrics tables, claims ledger and reproduction guide are held in the ATLANTEON data room (\texttt{Constellation\_v3}). Copernicus attribution: generated using E.U. Copernicus Marine Service Information, doi:10.48670/moi-00021.
+
+\section*{Acknowledgments}
+We thank the data providers: NOAA NCEI (IBTrACS, World Ocean Database), the Argo program and its national partners, the IOOS Glider DAC and glider operators, NOAA AOML (Global Drifter Program), NOAA PMEL and the PIRATA partners, the HYCOM consortium and US Navy, and Copernicus Marine Service. Analysis, code and drafting were assisted by Claude (Anthropic); every result is reproducible from the archived code and data and was independently checked.
+
+\begin{thebibliography}{99}\small
+\bibitem[Argo(2000)]{argo2000} Argo (2000). Argo float data and metadata from Global Data Assembly Centre (Argo GDAC). SEANOE. doi:10.17882/42182.
+\bibitem[Bourl\`es et al.(2008)]{bourles2008} Bourl\`es, B., et al. (2008). The PIRATA program: history, accomplishments, and future directions. \textit{Bulletin of the American Meteorological Society}, 89, 1111--1125.
+\bibitem[Boyer et al.(2018)]{boyer2018} Boyer, T. P., et al. (2018). \textit{World Ocean Database 2018}. NOAA Atlas NESDIS 87.
+\bibitem[Bretherton et al.(1976)]{bretherton1976} Bretherton, F. P., Davis, R. E., and Fandry, C. B. (1976). A technique for objective analysis and design of oceanographic experiments applied to MODE-73. \textit{Deep-Sea Research}, 23, 559--582.
+\bibitem[Chassignet et al.(2009)]{chassignet2009} Chassignet, E. P., et al. (2009). US GODAE: global ocean prediction with the HYbrid Coordinate Ocean Model (HYCOM). \textit{Oceanography}, 22(2), 64--75.
+\bibitem[Davis et al.(2022)]{davis2022} Davis, J., et al. (2022). Evolution of the surface wave field in Hurricane Teddy (2020) from an array of ALAMO floats. \textit{Ocean Sciences Meeting 2022}, abstract.
+\bibitem[Efron and Tibshirani(1993)]{efron1993} Efron, B., and Tibshirani, R. J. (1993). \textit{An Introduction to the Bootstrap}. Chapman and Hall.
+\bibitem[Halliwell et al.(2014)]{halliwell2014} Halliwell, G. R., Jr., Srinivasan, A., Kourafalou, V., Yang, H., Willey, D., Le H\'enaff, M., and Atlas, R. (2014). Rigorous evaluation of a fraternal twin ocean OSSE system for the open Gulf of Mexico. \textit{Journal of Atmospheric and Oceanic Technology}, 31, 105--130. doi:10.1175/JTECH-D-13-00011.1.
+\bibitem[Heidke(1926)]{heidke1926} Heidke, P. (1926). Berechnung des Erfolges und der G\"ute der Windst\"arkevorhersagen im Sturmwarnungsdienst. \textit{Geografiska Annaler}, 8, 301--349.
+\bibitem[Knapp et al.(2010)]{knapp2010} Knapp, K. R., Kruk, M. C., Levinson, D. H., Diamond, H. J., and Neumann, C. J. (2010). The International Best Track Archive for Climate Stewardship (IBTrACS). \textit{Bulletin of the American Meteorological Society}, 91, 363--376.
+\bibitem[Leipper and Volgenau(1972)]{leipper1972} Leipper, D. F., and Volgenau, D. (1972). Hurricane heat potential of the Gulf of Mexico. \textit{Journal of Physical Oceanography}, 2, 218--224.
+\bibitem[Lellouche et al.(2021)]{lellouche2021} Lellouche, J.-M., et al. (2021). The Copernicus global 1/12\textdegree\ oceanic and sea ice GLORYS12 reanalysis. \textit{Frontiers in Earth Science}, 9, 698876.
+\bibitem[Lumpkin and Centurioni(2019)]{lumpkin2019} Lumpkin, R., and Centurioni, L. (2019). Global Drifter Program quality-controlled 6-hour interpolated data from ocean surface drifting buoys. NOAA National Centers for Environmental Information.
+\bibitem[Rasmussen and Williams(2006)]{rasmussen2006} Rasmussen, C. E., and Williams, C. K. I. (2006). \textit{Gaussian Processes for Machine Learning}. MIT Press.
+\end{thebibliography}
+
+\appendix
+\section{Deviations from the pre-registrations}\label{app:dev}
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}llXl@{}}
+\toprule
+ID & Experiment & Change & Timing \\
+\midrule
+D1, D2 & A2 & Coast box and rapid-intensification wind rule clarified & Before results \\
+D3 & B1 & Already-deployed floats excluded; censoring rules & Before results \\
+D4 & A3 & Station list, quality flags, reference depth & Before values read \\
+D5 & A3 & Exploratory ``visible at all'' measure added & After primary result \\
+D6 & B2 & 2024 additions withdrawn; 17 entries & Before B2 values \\
+D7 & B2 & Trajectory and chaining details & Before B2 values \\
+D8 & A1 & Time-parsing bug fixed (interim 97.25\% became 97.16\%) & After interim result \\
+D9 & C1 & Ports, ship-time model, glider operations basis & Before C1 values \\
+D10 & B3, D1, D2 & Not run in this phase & Before any data analysed \\
+D11 & A1 & Full World Ocean Database release added; cross-source duplicates counted once & Before final A1 values \\
+X1 & X1 & Exploratory follow-on pre-registered after B2 & Before X1 values \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Claims discipline}
+Each sanctioned sentence maps to a claims-ledger row and its metrics. Not claimed: ATLANTEON hardware performance, station keeping, endurance, storm survival or validated unit cost; improved hurricane track or intensity forecasts; improvement against real measurements from nodes; that ATLANTEON is cheaper than every alternative; better classification of rapid-intensification-favourable ocean; and any submarine, counter-UUV, pursuit or tracking capability.
+
+\end{document}

@@ -1,0 +1,55 @@
+1
+00:00:00,591 --> 00:00:04,729
+Hurricanes feed on ocean heat we rarely measure.
+
+2
+00:00:05,591 --> 00:00:10,447
+Nearly ninety-five percent of Atlantic hurricane positions since 2010
+
+3
+00:00:10,487 --> 00:00:13,167
+had no subsurface measurement nearby.
+
+4
+00:00:13,207 --> 00:00:15,887
+Not one rapid-intensification onset did.
+
+5
+00:00:17,091 --> 00:00:20,306
+Most rapid intensification starts within two days.
+
+6
+00:00:22,091 --> 00:00:24,680
+In simulation, sixteen sensors holding station
+
+7
+00:00:24,720 --> 00:00:27,748
+had twenty-three percent lower ocean temperature error
+
+8
+00:00:27,788 --> 00:00:29,939
+than the same sensors drifting,
+
+9
+00:00:29,979 --> 00:00:32,569
+in fifteen of seventeen storm passages.
+
+10
+00:00:35,091 --> 00:00:40,678
+In simulation, staying within about twenty-five kilometers of its station keeps the full gain.
+
+11
+00:00:40,718 --> 00:00:44,697
+Drifting floats lose a third of it within ten days.
+
+12
+00:00:45,591 --> 00:00:49,837
+Gliders cost roughly four to eleven times more for that gain.
+
+13
+00:00:53,591 --> 00:00:54,663
+Pre-registered and labeled.
+
+14
+00:00:54,703 --> 00:00:57,629
+ATLANTEON: designed to hold station where storms grow.

@@ -1,0 +1,38 @@
+key,shown,experiment,metric,note_filter,value,source
+a1,94.6%,A1,blind_share_track_points_50km_48h,,0.9463722397476341,deliverables/master_metrics_v3.csv
+a1_ri,91 of 91,A1,blind_share_ri_onsets_50km_48h,,1.0,deliverables/master_metrics_v3.csv
+a1_ri,91 of 91,A1,n_ri_onsets,,91.0,deliverables/master_metrics_v3.csv
+a1_np,1.31 million,A1,n_profiles_used,,1310915.0,deliverables/master_metrics_v3.csv
+a1_ns,274,A1,n_storms,,274.0,deliverables/master_metrics_v3.csv
+a1_ntp,"5,706",A1,n_track_points,,5706.0,deliverables/master_metrics_v3.csv
+a2,62.5%,A2,share_ri_under_48h,PRIMARY,0.625,deliverables/master_metrics_v3.csv
+a2_24,35.2%,A2,share_ri_under_24h,,0.3515625,deliverables/master_metrics_v3.csv
+a2_med,33 h,A2,median_h_to_ri,,33.0,deliverables/master_metrics_v3.csv
+a2_n,128,A2,n_storms_with_ri,,128.0,deliverables/master_metrics_v3.csv
+b1_100,78%,B1,share_over_100km_day90_float_ALL,,0.780373831775701,deliverables/master_metrics_v3.csv
+b1_30,86 km,B1,median_km_day30_float_ALL,,85.99098859590585,deliverables/master_metrics_v3.csv
+b1_90,172 km,B1,median_km_day90_float_ALL,,171.56957888121536,deliverables/master_metrics_v3.csv
+b1_d30,273 km,B1,median_km_day30_drifter_ALL,,272.8326105622717,deliverables/master_metrics_v3.csv
+b2,23.4%,B2,rel_reduction,PRIMARY HOLD16 vs DRIFT16,0.23418630407804583,deliverables/master_metrics_v3.csv
+b2_hg,30.5%,B2,rel_reduction,HOLD16 vs GOFS,0.30509755754691753,deliverables/master_metrics_v3.csv
+b2_dg,9.3%,B2,rel_reduction,DRIFT16 vs GOFS,0.09259595884283901,deliverables/master_metrics_v3.csv
+b2_36,28.1%,B2,rel_reduction,HOLD36 vs DRIFT36;,0.28095022489543225,deliverables/master_metrics_v3.csv
+rm_GOFS,1.50,B2,rmse_GOFS,,1.5040681626999084,deliverables/master_metrics_v3.csv
+rm_DRIFT16,1.36,B2,rmse_DRIFT16,,1.3647975290097232,deliverables/master_metrics_v3.csv
+rm_HOLD16,1.05,B2,rmse_HOLD16,,1.0451806398760866,deliverables/master_metrics_v3.csv
+c1_p,3.7x,C1,cost_ratio,season_183d; pessimistic; Gliders,3.693383453230771,deliverables/master_metrics_v3.csv
+c1_c,10.8x,C1,cost_ratio,season_183d; central; Gliders,10.785595303860628,deliverables/master_metrics_v3.csv
+c2_pp,2.6,C2,entries_per_season_mean,,2.6,deliverables/master_metrics_v3.csv
+c2_red,31.8%,C2,pooled_reduction_HOLD16,,0.3178443007977344,deliverables/master_metrics_v3.csv
+c2_2019,31%,C2,season_reduction_HOLD16,season 2019;,0.30560011608081294,deliverables/master_metrics_v3.csv
+c2_2020,30%,C2,season_reduction_HOLD16,season 2020;,0.2960500080495031,deliverables/master_metrics_v3.csv
+c2_2021,38%,C2,season_reduction_HOLD16,season 2021;,0.3785031818186191,deliverables/master_metrics_v3.csv
+c2_2022,42%,C2,season_reduction_HOLD16,season 2022;,0.4239623842831537,deliverables/master_metrics_v3.csv
+b4,0.68 vs 0.69,B4,hss_GOFS,,0.6805573727593877,deliverables/master_metrics_v3.csv
+b4,0.68 vs 0.69,B4,hss_HOLD16,,0.6930399218212747,deliverables/master_metrics_v3.csv
+x1_r,about 25 km,X1,gain_retained_RING_25,,1.0704292765746315,deliverables/master_metrics_v3.csv
+x1_90,48 km,X1,breakpoint_ring_R90_km,,48.286432066652026,deliverables/master_metrics_v3.csv
+x1_75,61 km,X1,breakpoint_ring_R75_km,,60.590521716208535,deliverables/master_metrics_v3.csv
+x1_d5,81%,X1,gain_retained_DRIFT_5,,0.8079293650457986,deliverables/master_metrics_v3.csv
+x1_d10,66%,X1,gain_retained_DRIFT_10,,0.6617984246789879,deliverables/master_metrics_v3.csv
+x1_m5,24 km,X1,median_distance_km_DRIFT_5,,24.091938804879703,deliverables/master_metrics_v3.csv

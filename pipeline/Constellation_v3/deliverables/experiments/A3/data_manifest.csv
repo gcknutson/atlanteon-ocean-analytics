@@ -1,0 +1,2 @@
+dataset,provider,evidence_class,file,bytes,sha256,license
+"PIRATA daily temperature (pmelTaoDyT)",NOAA PMEL via NOAA CoastWatch ERDDAP,MEASURED,data/raw/moorings/pirata_daily_T_north_2000_2024.csv,47985908,8591daa03353a7127f1beb415d463cc9971bd74bae21101ac0a5598410a952c5,"Public; cite TAO/TRITON, PIRATA project office, PMEL"

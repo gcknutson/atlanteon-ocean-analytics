@@ -1,0 +1,123 @@
+1
+00:00:00,600 --> 00:00:02,754
+Hurricanes feed on ocean heat.
+
+2
+00:00:02,794 --> 00:00:05,386
+Most of that heat goes unmeasured.
+
+3
+00:00:06,600 --> 00:00:11,081
+We checked every Atlantic hurricane from 2010 to 2024
+
+4
+00:00:11,121 --> 00:00:14,598
+against more than a million ocean profiles.
+
+5
+00:00:14,638 --> 00:00:20,627
+Nearly ninety-five percent of storm positions had no measurement below the surface
+
+6
+00:00:20,667 --> 00:00:24,646
+within fifty kilometers in the prior two days.
+
+7
+00:00:24,686 --> 00:00:27,158
+Not one rapid-intensification onset did.
+
+8
+00:00:28,600 --> 00:00:30,401
+And storms move fast.
+
+9
+00:00:30,441 --> 00:00:36,846
+Six in ten rapidly intensifying storms began within two days of the first advisory.
+
+10
+00:00:44,600 --> 00:00:46,959
+Today's profiling floats drift.
+
+11
+00:00:46,999 --> 00:00:54,155
+More than three quarters were over a hundred kilometers from their start
+
+12
+00:00:54,195 --> 00:00:55,954
+after ninety days.
+
+13
+00:00:55,994 --> 00:00:58,952
+Surface drifters scatter even faster.
+
+14
+00:01:00,600 --> 00:01:04,412
+So we ran a controlled test in simulation.
+
+15
+00:01:04,452 --> 00:01:08,746
+Same sixteen sensors, same ocean, seventeen real storm passages.
+
+16
+00:01:08,786 --> 00:01:14,043
+The only difference: hold station, or drift on real float tracks.
+
+17
+00:01:14,083 --> 00:01:19,341
+Sensors that held station had twenty-three percent lower upper-ocean temperature error
+
+18
+00:01:19,381 --> 00:01:24,638
+than the same sensors drifting, in fifteen of seventeen storm passages.
+
+19
+00:01:24,678 --> 00:01:27,527
+Station keeping is ATLANTEON's design target.
+
+20
+00:01:28,600 --> 00:01:31,095
+How far can a node stray?
+
+21
+00:01:31,135 --> 00:01:37,011
+In simulation, staying within about twenty-five kilometers of its station keeps the full gain.
+
+22
+00:01:37,051 --> 00:01:41,236
+Drifting floats lose a third of it within ten days.
+
+23
+00:01:42,600 --> 00:01:48,887
+Matching that gain with gliders costs roughly four to eleven times more per season.
+
+24
+00:01:48,927 --> 00:01:51,147
+Drifting floats never reach it.
+
+25
+00:01:51,187 --> 00:01:56,118
+These costs are modeled, and node price is a planning target.
+
+26
+00:01:57,600 --> 00:02:03,019
+Two fixed fields in the Gulf and Caribbean would have met two to three storms a season,
+
+27
+00:02:03,059 --> 00:02:04,945
+with about a third less error.
+
+28
+00:02:07,600 --> 00:02:11,539
+Every verdict was set by rules written before the analysis.
+
+29
+00:02:11,579 --> 00:02:15,120
+Where a test showed no gain, we report it.
+
+30
+00:02:15,160 --> 00:02:17,507
+Next, real sensors against real measurements.
+
+31
+00:02:17,547 --> 00:02:20,690
+ATLANTEON: designed to hold station where storms grow.

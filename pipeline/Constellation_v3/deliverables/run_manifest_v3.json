@@ -1,0 +1,19 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "seed": 20261029,
+  "bootstrap_resamples": 2000,
+  "bootstrap_unit": "whole clusters (storm entries for B2, B4, C2; storms for A1, A2; mooring-years for A3)",
+  "preregistration_sha256": {
+    "PREREGISTRATION_v3.md": "82ac6edb1dca3f911c791a073031fa6f44adb2753726c97997a00881d69629cf",
+    "PREREGISTRATION_v3_P34.md": "f73a9f171c31b282854cf0eaf2fb680dafc139bc80c9f42df12cc78e415dfeb6",
+    "PREREGISTRATION_v3_X1.md": "1a6239709e6adb4375a7f7f47caf070783ee5640aaec598e6f0012279797a9c1"
+  },
+  "a1_status": "FINAL (WOD recent additions + main release ocldb1796873411)",
+  "n_files": 123,
+  "independent_review": "Two independent reviews (2026-12-10): about 435 values checked across report, ledger, dashboard, video, slide and data-room edition; corrections applied"
+}

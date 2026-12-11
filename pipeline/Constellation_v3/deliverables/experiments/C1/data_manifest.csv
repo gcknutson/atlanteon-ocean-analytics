@@ -1,0 +1,3 @@
+dataset,evidence_class,file,bytes,sha256,license
+Cost inputs with citations (see C1_cost_inputs.csv),MODELED,deliverables/experiments/C1/C1_cost_inputs.csv,1161,96529f0e561c141269e297e9572ea90079d526438aa48c024d8a6bd067be3deb,Cited public sources; ATLANTEON node price is a planning target
+B2 per-entry errors (input),SIMULATED,deliverables/experiments/B2/per_entry_sse.csv,8110,a2d19b269518ee2235b82247e7e5d8004955f2ee4d51efe6e8b5aeb65e886ce4,ATLANTEON

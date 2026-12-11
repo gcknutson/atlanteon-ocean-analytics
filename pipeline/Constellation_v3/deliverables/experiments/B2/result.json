@@ -1,0 +1,216 @@
+{
+  "experiment": "B2",
+  "evidence": "SIMULATED nodes on MODELED ocean (GOFS background, GLORYS truth); drift trajectories MEASURED",
+  "n_entries": 17,
+  "entries": [
+    "R2 BARRY 2019",
+    "R2 BETA 2020",
+    "R2 HANNA 2020",
+    "R2 IDA 2021",
+    "R2 MARCO 2020",
+    "R3 ARTHUR 2020",
+    "R3 ERIN 2019",
+    "R3 MELISSA 2019",
+    "R3 OMAR 2020",
+    "RC DELTA 2020",
+    "RC ETA 2020",
+    "RC FRED 2021",
+    "RC IAN 2022",
+    "RC IDA 2021",
+    "RC IOTA 2020",
+    "RC LISA 2022",
+    "RC NANA 2020"
+  ],
+  "pools": {
+    "R2_floats": 54,
+    "RC_floats": 32,
+    "R3_floats": 15,
+    "R2_drifters": 140,
+    "RC_drifters": 81,
+    "R3_drifters": 31
+  },
+  "ndraw": 50,
+  "mde_80pct": "about 22% (pre-registered)",
+  "rmse": {
+    "GOFS": 1.5040681626999084,
+    "HOLD16": 1.0451806398760866,
+    "HOLD36": 0.9774091812958265,
+    "DRIFT16": 1.3647975290097232,
+    "DRIFT36": 1.3593067060673052,
+    "DRIFT16_gdp": 1.393398827887078,
+    "DRIFT36_gdp": 1.3334241831623646,
+    "DRIFT16_reseed": 1.3591143100220093,
+    "DRIFT36_reseed": 1.1499437873416507
+  },
+  "comparisons": {
+    "PRIMARY HOLD16 vs DRIFT16": {
+      "a": 1.0451806398760866,
+      "b": 1.3647975290097232,
+      "diff": -0.3196168891336366,
+      "ci95": [
+        -0.6054795804135762,
+        -0.10207655029594369
+      ],
+      "rel_reduction": 0.23418630407804583,
+      "decision": "IMPROVEMENT ESTABLISHED",
+      "median_entry_rel": 0.15637323910576179,
+      "entries_better": 15,
+      "entries_worse": 2
+    },
+    "HOLD36 vs DRIFT36": {
+      "a": 0.9774091812958265,
+      "b": 1.3593067060673052,
+      "diff": -0.38189752477147865,
+      "ci95": [
+        -0.5560583384575317,
+        -0.15653848995280828
+      ],
+      "rel_reduction": 0.28095022489543225,
+      "decision": "SUBSTANTIAL IMPROVEMENT",
+      "median_entry_rel": 0.2534407122692802,
+      "entries_better": 14,
+      "entries_worse": 3
+    },
+    "HOLD16 vs DRIFT16_gdp": {
+      "a": 1.0451806398760866,
+      "b": 1.393398827887078,
+      "diff": -0.34821818801099136,
+      "ci95": [
+        -0.5752722299031865,
+        -0.17160030250717626
+      ],
+      "rel_reduction": 0.24990561283808632,
+      "decision": "IMPROVEMENT ESTABLISHED",
+      "median_entry_rel": 0.27305151323633087,
+      "entries_better": 15,
+      "entries_worse": 2
+    },
+    "HOLD36 vs DRIFT36_gdp": {
+      "a": 0.9774091812958265,
+      "b": 1.3334241831623646,
+      "diff": -0.356015001866538,
+      "ci95": [
+        -0.4072859394298076,
+        -0.3131112336007991
+      ],
+      "rel_reduction": 0.2669930591945682,
+      "decision": "SUBSTANTIAL IMPROVEMENT",
+      "median_entry_rel": 0.27956919456046514,
+      "entries_better": 15,
+      "entries_worse": 2
+    },
+    "HOLD16 vs DRIFT16_reseed": {
+      "a": 1.0451806398760866,
+      "b": 1.3591143100220093,
+      "diff": -0.31393367014592277,
+      "ci95": [
+        -0.5433635281409697,
+        -0.050938777140326685
+      ],
+      "rel_reduction": 0.23098400762246332,
+      "decision": "IMPROVEMENT ESTABLISHED",
+      "median_entry_rel": 0.1213066529075515,
+      "entries_better": 14,
+      "entries_worse": 3
+    },
+    "HOLD36 vs DRIFT36_reseed": {
+      "a": 0.9774091812958265,
+      "b": 1.1499437873416507,
+      "diff": -0.17253460604582416,
+      "ci95": [
+        -0.23008205921507804,
+        -0.0977877681792627
+      ],
+      "rel_reduction": 0.1500374261290424,
+      "decision": "IMPROVEMENT ESTABLISHED",
+      "median_entry_rel": 0.13519037095376896,
+      "entries_better": 12,
+      "entries_worse": 5
+    },
+    "DRIFT16 vs GOFS": {
+      "a": 1.3647975290097232,
+      "b": 1.5040681626999084,
+      "diff": -0.13927063369018522,
+      "ci95": [
+        -0.23779363037182516,
+        0.011737963172666467
+      ],
+      "rel_reduction": 0.09259595884283901,
+      "decision": "NO ESTABLISHED IMPROVEMENT",
+      "median_entry_rel": 0.08789995823529778,
+      "entries_better": 12,
+      "entries_worse": 5
+    },
+    "HOLD16 vs GOFS (Exp 11 check)": {
+      "a": 1.0451806398760866,
+      "b": 1.5040681626999084,
+      "diff": -0.45888752282382184,
+      "ci95": [
+        -0.7965545623093605,
+        -0.14578715740466133
+      ],
+      "rel_reduction": 0.30509755754691753,
+      "decision": "SUBSTANTIAL IMPROVEMENT",
+      "median_entry_rel": 0.32020311956974545,
+      "entries_better": 14,
+      "entries_worse": 3
+    }
+  },
+  "per_field": {
+    "R2": {
+      "GOFS": 1.3268482425319092,
+      "HOLD16": 0.9780106570945761,
+      "HOLD36": 0.7502955634542272,
+      "DRIFT16": 1.122361582188212,
+      "DRIFT36": 1.005689636037288,
+      "DRIFT16_gdp": 1.1693278691897824,
+      "DRIFT36_gdp": 1.1031079775479817,
+      "DRIFT16_reseed": 1.0656166184041107,
+      "DRIFT36_reseed": 0.9457345686390455
+    },
+    "R3": {
+      "GOFS": 2.488730594555355,
+      "HOLD16": 1.7514963787572908,
+      "HOLD36": 1.7932653549645405,
+      "DRIFT16": 2.4368625361419713,
+      "DRIFT36": 2.5309629179208977,
+      "DRIFT16_gdp": 2.3193015489137543,
+      "DRIFT36_gdp": 2.2085102190283488,
+      "DRIFT16_reseed": 2.4977183916547876,
+      "DRIFT36_reseed": 2.083120363313259
+    },
+    "RC": {
+      "GOFS": 0.909083939280658,
+      "HOLD16": 0.5444315423747216,
+      "HOLD36": 0.44336033787006807,
+      "DRIFT16": 0.6538465769957438,
+      "DRIFT36": 0.5888091358140501,
+      "DRIFT16_gdp": 0.8793397733160302,
+      "DRIFT36_gdp": 0.8674641461187335,
+      "DRIFT16_reseed": 0.5836377471250577,
+      "DRIFT36_reseed": 0.49816005195519986
+    }
+  },
+  "drift_node_status": {
+    "DRIFT16_inside_box": 0.6663235294117648,
+    "DRIFT16_lost": 0.03132352941176471,
+    "DRIFT16_valid_150m": 0.6378676470588235,
+    "DRIFT16_gdp_inside_box": 0.17426470588235293,
+    "DRIFT16_gdp_lost": 0.32786764705882354,
+    "DRIFT16_gdp_valid_150m": 0.18,
+    "DRIFT16_reseed_inside_box": 0.9141911764705882,
+    "DRIFT16_reseed_lost": 0.0013970588235294118,
+    "DRIFT16_reseed_valid_150m": 0.7451470588235294,
+    "DRIFT36_inside_box": 0.6462091503267974,
+    "DRIFT36_lost": 0.02954248366013072,
+    "DRIFT36_valid_150m": 0.630359477124183,
+    "DRIFT36_gdp_inside_box": 0.16679738562091503,
+    "DRIFT36_gdp_lost": 0.3338888888888889,
+    "DRIFT36_gdp_valid_150m": 0.17735294117647057,
+    "DRIFT36_reseed_inside_box": 0.8934967320261439,
+    "DRIFT36_reseed_lost": 0.0017973856209150328,
+    "DRIFT36_reseed_valid_150m": 0.7348692810457517
+  },
+  "drift_days_median": 108.25,
+  "seed": 20261029
+}

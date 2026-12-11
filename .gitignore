@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+pipeline/Constellation_v3/work/vseg/
+pipeline/Constellation_v3/work/vcache.npz
+pipeline/Constellation_v3/work/brief.pptx
+pipeline/Constellation_v3/work/ev_raw.pptx

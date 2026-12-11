@@ -1,0 +1,904 @@
+experiment,metric,encounter,subset,value,numerator,denominator,unit,evidence_class,note
+1,reproduction_tracks,all,,2368,,,count,PUBLISHED_DERIVED,E1-R
+1,reproduction_encounters_with_tracks,all,,1186,,,count,PUBLISHED_DERIVED,E1-R
+1,reproduction_deployments,all,,11,,,count,PUBLISHED_DERIVED,E1-R
+1,reproduction_group_size_mean,all,,1.997,,,count,PUBLISHED_DERIVED,E1-R
+1,reproduction_group_size_min,all,,1,,,count,PUBLISHED_DERIVED,E1-R
+1,reproduction_group_size_max,all,,8,,,count,PUBLISHED_DERIVED,E1-R
+1,reproduction_max_concurrent_mean,all,,1.745,,,count,PUBLISHED_DERIVED,E1-R
+1,reproduction_max_concurrent_max,all,,6,,,count,PUBLISHED_DERIVED,E1-R
+1,reproduction_published_tracks,all,,2738,,,count,PUBLISHED_DERIVED,paper comparator
+1,reproduction_published_group_size_mean,all,,2.34,,,count,PUBLISHED_DERIVED,paper comparator
+1,consistency_non_monotonic_time_steps,all,,0,,,count,PUBLISHED_DERIVED,
+1,consistency_smoothed_steps_over_5mps,all,,6335,,,count,PUBLISHED_DERIVED,
+1,consistency_smoothed_steps_dt_ge_1s,all,,133780,,,count,PUBLISHED_DERIVED,
+1,consistency_raw_points_deeper_than_ref_plus_50m,all,,21260,,,count,PUBLISHED_DERIVED,
+1,consistency_raw_points_above_surface,all,,0,,,count,PUBLISHED_DERIVED,
+1,consistency_raw_points,all,,934643,,,count,PUBLISHED_DERIVED,
+1,test_median_3d_error,test,h=60s;persistence,93.22,,2087.0,m,MODELED,PRIMARY E1-P
+1,test_median_3d_error,test,h=60s;constant_velocity,54.49,,2087.0,m,MODELED,PRIMARY E1-P
+1,test_median_3d_error,test,h=60s;ridge_individual,52.36,,2087.0,m,MODELED,PRIMARY E1-P
+1,test_median_3d_error,test,h=60s;hgb_individual,53.88,,2087.0,m,MODELED,PRIMARY E1-P
+1,test_median_3d_error,test,h=60s;ridge_group,51.4,,2087.0,m,MODELED,PRIMARY E1-P
+1,test_median_3d_error,test,h=60s;hgb_group,54.42,,2087.0,m,MODELED,PRIMARY E1-P
+1,diff_median_model_minus_best_baseline,test,h=60s;ridge_group-constant_velocity,-3.09,,348.0,m,MODELED,encounter clusters
+1,diff_ci95_lo,test,h=60s,-4.63,,348.0,m,MODELED,
+1,diff_ci95_hi,test,h=60s,-1.01,,348.0,m,MODELED,
+1,relative_error_reduction,test,h=60s,0.0568,,,fraction,MODELED,
+1,decision,test,h=60s,NO ESTABLISHED IMPROVEMENT (NULL),,,,MODELED,
+1,group_minus_individual_median,test,h=60s,-0.96,,,m,MODELED,E1-S1
+1,group_minus_individual_ci95_lo,test,h=60s,-1.65,,,m,MODELED,
+1,group_minus_individual_ci95_hi,test,h=60s,0.05,,,m,MODELED,
+1,group_minus_individual_when_others_present,test,h=60s,-3.15,,,m,MODELED,
+1,share_windows_with_other_whales,test,h=60s,0.3718,,,fraction,MODELED,
+1,calibration_r95_validation,test,h=60s,112.3,,,m,MODELED,E1-S3
+1,calibration_test_coverage,test,h=60s,0.9401,,,fraction,MODELED,target 0.95
+1,n_test_windows,test,h=60s,2087,,,count,MODELED,
+1,test_median_3d_error,test,h=30s;persistence,52.51,,2304.0,m,MODELED,
+1,test_median_3d_error,test,h=30s;constant_velocity,28.57,,2304.0,m,MODELED,
+1,test_median_3d_error,test,h=30s;ridge_individual,29.01,,2304.0,m,MODELED,
+1,test_median_3d_error,test,h=30s;hgb_individual,30.83,,2304.0,m,MODELED,
+1,test_median_3d_error,test,h=30s;ridge_group,28.73,,2304.0,m,MODELED,
+1,test_median_3d_error,test,h=30s;hgb_group,30.3,,2304.0,m,MODELED,
+1,diff_median_model_minus_best_baseline,test,h=30s;ridge_group-constant_velocity,0.16,,359.0,m,MODELED,encounter clusters
+1,diff_ci95_lo,test,h=30s,-0.66,,359.0,m,MODELED,
+1,diff_ci95_hi,test,h=30s,1.09,,359.0,m,MODELED,
+1,relative_error_reduction,test,h=30s,-0.0055,,,fraction,MODELED,
+1,decision,test,h=30s,NO ESTABLISHED IMPROVEMENT (NULL),,,,MODELED,
+1,group_minus_individual_median,test,h=30s,-0.28,,,m,MODELED,E1-S1
+1,group_minus_individual_ci95_lo,test,h=30s,-0.55,,,m,MODELED,
+1,group_minus_individual_ci95_hi,test,h=30s,0.28,,,m,MODELED,
+1,group_minus_individual_when_others_present,test,h=30s,-0.93,,,m,MODELED,
+1,share_windows_with_other_whales,test,h=30s,0.3628,,,fraction,MODELED,
+1,calibration_r95_validation,test,h=30s,80.6,,,m,MODELED,E1-S3
+1,calibration_test_coverage,test,h=30s,0.9657,,,fraction,MODELED,target 0.95
+1,n_test_windows,test,h=30s,2304,,,count,MODELED,
+1,test_median_3d_error,test,h=120s;persistence,168.66,,1739.0,m,MODELED,
+1,test_median_3d_error,test,h=120s;constant_velocity,112.35,,1739.0,m,MODELED,
+1,test_median_3d_error,test,h=120s;ridge_individual,99.36,,1739.0,m,MODELED,
+1,test_median_3d_error,test,h=120s;hgb_individual,101.04,,1739.0,m,MODELED,
+1,test_median_3d_error,test,h=120s;ridge_group,97.48,,1739.0,m,MODELED,
+1,test_median_3d_error,test,h=120s;hgb_group,100.67,,1739.0,m,MODELED,
+1,diff_median_model_minus_best_baseline,test,h=120s;ridge_group-constant_velocity,-14.87,,318.0,m,MODELED,encounter clusters
+1,diff_ci95_lo,test,h=120s,-19.79,,318.0,m,MODELED,
+1,diff_ci95_hi,test,h=120s,-10.09,,318.0,m,MODELED,
+1,relative_error_reduction,test,h=120s,0.1324,,,fraction,MODELED,
+1,decision,test,h=120s,IMPROVEMENT ESTABLISHED,,,,MODELED,
+1,group_minus_individual_median,test,h=120s,-1.88,,,m,MODELED,E1-S1
+1,group_minus_individual_ci95_lo,test,h=120s,-3.79,,,m,MODELED,
+1,group_minus_individual_ci95_hi,test,h=120s,-0.14,,,m,MODELED,
+1,group_minus_individual_when_others_present,test,h=120s,-3.33,,,m,MODELED,
+1,share_windows_with_other_whales,test,h=120s,0.3588,,,fraction,MODELED,
+1,calibration_r95_validation,test,h=120s,204.3,,,m,MODELED,E1-S3
+1,calibration_test_coverage,test,h=120s,0.9379,,,fraction,MODELED,target 0.95
+1,n_test_windows,test,h=120s,1739,,,count,MODELED,
+1,forecast_status,all,h=300s,NOT_EVALUABLE (insufficient windows),,,,NOT_EVALUABLE,
+1,gap_bridging_interp_median_m,test,gap=30s,8.29,,191.0,m,MODELED,E1-S2
+1,gap_bridging_cv_median_m,test,gap=30s,17.14,,191.0,m,MODELED,E1-S2
+1,gap_bridging_hold_median_m,test,gap=30s,31.29,,191.0,m,MODELED,E1-S2
+1,gap_bridging_interp_median_m,test,gap=60s,14.05,,182.0,m,MODELED,E1-S2
+1,gap_bridging_cv_median_m,test,gap=60s,28.16,,182.0,m,MODELED,E1-S2
+1,gap_bridging_hold_median_m,test,gap=60s,51.91,,182.0,m,MODELED,E1-S2
+1,gap_bridging_interp_median_m,test,gap=120s,28.85,,163.0,m,MODELED,E1-S2
+1,gap_bridging_cv_median_m,test,gap=120s,55.54,,163.0,m,MODELED,E1-S2
+1,gap_bridging_hold_median_m,test,gap=120s,94.41,,163.0,m,MODELED,E1-S2
+1,encounters_with_2plus_whales,all,,672,,,count,PUBLISHED_DERIVED,E1-S4
+1,share_encounters_2plus_whales,all,,0.5666,,,fraction,PUBLISHED_DERIVED,
+1,nearest_neighbour_distance_median,all,,296.0,,32635.0,m,PUBLISHED_DERIVED,
+1,nearest_neighbour_distance_p10,all,,101.4,,32635.0,m,PUBLISHED_DERIVED,
+1,nearest_neighbour_distance_p90,all,,867.3,,32635.0,m,PUBLISHED_DERIVED,
+2,coverage_gain_all_vs_best_single,179,all4 - EW,0.0295,,339.0,fraction,PUBLISHED_DERIVED,"PRIMARY E2-P, 10 s bins"
+2,coverage_best_single,179,EW,0.826,,339.0,fraction,PUBLISHED_DERIVED,
+2,coverage_all_four,179,EE+EW+EN+ES,0.8555,,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share,179,EE+EW+EN+ES,0.7345,,339.0,fraction,PUBLISHED_DERIVED,E2-S1
+2,fix_capable_share_strict_two_arrays,179,EE+EW,0.2625,,339.0,fraction,PUBLISHED_DERIVED,E2-S1 sensitivity
+2,published_position_share,179,published,0.8348,,339.0,fraction,PUBLISHED_DERIVED,
+2,coverage_gain_whale_bootstrap_95_lo,179,,0.0,,2.0,fraction,PUBLISHED_DERIVED,descriptive only
+2,coverage_gain_whale_bootstrap_95_hi,179,,0.0543,,2.0,fraction,PUBLISHED_DERIVED,descriptive only
+2,coverage_gain_all_vs_best_single,216,all4 - ES,0.0293,,1160.0,fraction,PUBLISHED_DERIVED,"PRIMARY E2-P, 10 s bins"
+2,coverage_best_single,216,ES,0.6957,,1160.0,fraction,PUBLISHED_DERIVED,
+2,coverage_all_four,216,EE+EW+EN+ES,0.725,,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share,216,EE+EW+EN+ES,0.7147,,1160.0,fraction,PUBLISHED_DERIVED,E2-S1
+2,fix_capable_share_strict_two_arrays,216,EE+EW,0.2431,,1160.0,fraction,PUBLISHED_DERIVED,E2-S1 sensitivity
+2,published_position_share,216,published,0.7009,,1160.0,fraction,PUBLISHED_DERIVED,
+2,coverage_gain_whale_bootstrap_95_lo,216,,0.0158,,7.0,fraction,PUBLISHED_DERIVED,descriptive only
+2,coverage_gain_whale_bootstrap_95_hi,216,,0.0422,,7.0,fraction,PUBLISHED_DERIVED,descriptive only
+2,coverage_gain_all_vs_best_single,600,all4 - EW,0.0254,,945.0,fraction,PUBLISHED_DERIVED,"PRIMARY E2-P, 10 s bins"
+2,coverage_best_single,600,EW,0.6794,,945.0,fraction,PUBLISHED_DERIVED,
+2,coverage_all_four,600,EE+EW+EN+ES,0.7048,,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share,600,EE+EW+EN+ES,0.6783,,945.0,fraction,PUBLISHED_DERIVED,E2-S1
+2,fix_capable_share_strict_two_arrays,600,EE+EW,0.2582,,945.0,fraction,PUBLISHED_DERIVED,E2-S1 sensitivity
+2,published_position_share,600,published,0.6497,,945.0,fraction,PUBLISHED_DERIVED,
+2,coverage_gain_whale_bootstrap_95_lo,600,,0.0011,,6.0,fraction,PUBLISHED_DERIVED,descriptive only
+2,coverage_gain_whale_bootstrap_95_hi,600,,0.0686,,6.0,fraction,PUBLISHED_DERIVED,descriptive only
+2,coverage_gain_all_vs_best_single_bin5s,179,,0.0295,,,fraction,PUBLISHED_DERIVED,sensitivity
+2,coverage_gain_all_vs_best_single_bin5s,216,,0.0285,,,fraction,PUBLISHED_DERIVED,sensitivity
+2,coverage_gain_all_vs_best_single_bin5s,600,,0.0223,,,fraction,PUBLISHED_DERIVED,sensitivity
+2,coverage_gain_all_vs_best_single_bin30s,179,,0.0351,,,fraction,PUBLISHED_DERIVED,sensitivity
+2,coverage_gain_all_vs_best_single_bin30s,216,,0.041,,,fraction,PUBLISHED_DERIVED,sensitivity
+2,coverage_gain_all_vs_best_single_bin30s,600,,0.0314,,,fraction,PUBLISHED_DERIVED,sensitivity
+2,coverage_subset,179,EE,0.3215,109.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EE,0.0,0.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EE,5.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EE+EN,0.4454,151.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EE+EN,0.2212,75.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EE+EN,7.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EE+EN+ES,0.7434,252.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EE+EN+ES,0.3068,104.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EE+EN+ES,5.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EE+ES,0.7404,251.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EE+ES,0.3038,103.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EE+ES,5.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EE+EW,0.8555,290.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EE+EW,0.2625,89.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EE+EW,1.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EE+EW+EN,0.8555,290.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EE+EW+EN,0.3982,135.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EE+EW+EN,1.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EE+EW+EN+ES,0.8555,290.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EE+EW+EN+ES,0.7345,249.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EE+EW+EN+ES,1.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EE+EW+ES,0.8555,290.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EE+EW+ES,0.7316,248.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EE+EW+ES,1.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EN,0.354,120.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EN,0.0,0.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EN,9.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EN+ES,0.7345,249.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EN+ES,0.0,0.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EN+ES,5.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,ES,0.7316,248.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,ES,0.0,0.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,ES,5.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EW,0.826,280.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EW,0.0,0.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EW,2.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EW+EN,0.826,280.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EW+EN,0.3481,118.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EW+EN,2.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EW+EN+ES,0.8466,287.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EW+EN+ES,0.708,240.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EW+EN+ES,1.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,EW+ES,0.8466,287.0,339.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,179,EW+ES,0.705,239.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,EW+ES,1.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,179,PUBLISHED_POSITION,0.8348,283.0,339.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,179,PUBLISHED_POSITION,2.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EE,0.3388,393.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EE,0.0,0.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EE,28.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EE+EN,0.6784,787.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EE+EN,0.306,355.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EE+EN,13.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EE+EN+ES,0.7172,832.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EE+EN+ES,0.3319,385.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EE+EN+ES,10.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EE+ES,0.7,812.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EE+ES,0.3276,380.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EE+ES,13.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EE+EW,0.725,841.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EE+EW,0.2431,282.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EE+EW,9.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EE+EW+EN,0.725,841.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EE+EW+EN,0.6603,766.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EE+EW+EN,9.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EE+EW+EN+ES,0.725,841.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EE+EW+EN+ES,0.7147,829.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EE+EW+EN+ES,9.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EE+EW+ES,0.725,841.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EE+EW+ES,0.6974,809.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EE+EW+ES,9.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EN,0.6586,764.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EN,0.0,0.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EN,15.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EN+ES,0.7147,829.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EN+ES,0.0,0.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EN+ES,11.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,ES,0.6957,807.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,ES,0.0,0.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,ES,15.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EW,0.6759,784.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EW,0.0,0.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EW,13.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EW+EN,0.7086,822.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EW+EN,0.6155,714.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EW+EN,11.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EW+EN+ES,0.7224,838.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EW+EN+ES,0.6647,771.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EW+EN+ES,10.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,EW+ES,0.7224,838.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,216,EW+ES,0.6431,746.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,EW+ES,10.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,216,PUBLISHED_POSITION,0.7009,813.0,1160.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,216,PUBLISHED_POSITION,14.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EE,0.2984,282.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EE,0.0,0.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EE,27.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EE+EN,0.5915,559.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EE+EN,0.2751,260.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EE+EN,18.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EE+EN+ES,0.6847,647.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EE+EN+ES,0.2878,272.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EE+EN+ES,14.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EE+ES,0.6476,612.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EE+ES,0.2677,253.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EE+ES,16.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EE+EW,0.7048,666.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EE+EW,0.2582,244.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EE+EW,11.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EE+EW+EN,0.7048,666.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EE+EW+EN,0.582,550.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EE+EW+EN,11.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EE+EW+EN+ES,0.7048,666.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EE+EW+EN+ES,0.6783,641.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EE+EW+EN+ES,11.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EE+EW+ES,0.7048,666.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EE+EW+ES,0.6307,596.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EE+EW+ES,11.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EN,0.5799,548.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EN,0.0,0.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EN,19.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EN+ES,0.6783,641.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EN+ES,0.0,0.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EN+ES,15.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,ES,0.6286,594.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,ES,0.0,0.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,ES,19.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EW,0.6794,642.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EW,0.0,0.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EW,13.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EW+EN,0.6963,658.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EW+EN,0.5587,528.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EW+EN,11.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EW+EN+ES,0.6984,660.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EW+EN+ES,0.6571,621.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EW+EN+ES,11.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,EW+ES,0.6889,651.0,945.0,fraction,PUBLISHED_DERIVED,
+2,fix_capable_share_subset,600,EW+ES,0.618,584.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,EW+ES,13.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,coverage_subset,600,PUBLISHED_POSITION,0.6497,614.0,945.0,fraction,PUBLISHED_DERIVED,
+2,gaps_longer_than_60s,600,PUBLISHED_POSITION,15.0,,,,PUBLISHED_DERIVED,"E2-S4 count, summed over whales"
+2,shared_detection_rate,179,EE,0.0065,5.0,775.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,179,EE,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,179,EE,0.0135,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,179,EE,,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,179,EE,0.0203,,38087.0,,MEASURED,
+2,shared_detection_rate,179,EW,0.0495,157.0,3170.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,179,EW,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,179,EW,0.099,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,179,EW,,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,179,EW,0.0306,,103603.0,,MEASURED,
+2,shared_detection_rate,179,EN,0.0205,32.0,1558.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,179,EN,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,179,EN,0.0379,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,179,EN,,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,179,EN,0.0425,,31855.0,,MEASURED,
+2,shared_detection_rate,179,ES,0.0461,132.0,2865.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,179,ES,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,179,ES,0.088,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,179,ES,,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,179,ES,0.1799,,14751.0,,MEASURED,
+2,shared_detection_rate,216,EE,0.0283,68.0,2400.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,216,EE,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,216,EE,0.0173,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,216,EE,0.0711,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,216,EE,0.5098,,4708.0,,MEASURED,
+2,shared_detection_rate,216,EW,0.089,736.0,8269.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,216,EW,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,216,EW,0.0147,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,216,EW,0.2046,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,216,EW,0.7219,,11454.0,,MEASURED,
+2,shared_detection_rate,216,EN,0.111,819.0,7377.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,216,EN,0.0019,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,216,EN,0.0466,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,216,EN,0.2464,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,216,EN,0.7584,,5340.0,,MEASURED,
+2,shared_detection_rate,216,ES,0.1077,869.0,8067.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,216,ES,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,216,ES,0.0463,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,216,ES,0.2476,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,216,ES,0.648,,9293.0,,MEASURED,
+2,shared_detection_rate,600,EE,0.0158,26.0,1650.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,600,EE,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,600,EE,0.009,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,600,EE,0.0408,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,600,EE,,,,,NOT_EVALUABLE,Deviation D2 date mismatch
+2,shared_detection_rate,600,EW,0.0934,624.0,6678.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,600,EW,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,600,EW,0.05,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,600,EW,0.1987,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,600,EW,,,,,NOT_EVALUABLE,Deviation D2 date mismatch
+2,shared_detection_rate,600,EN,0.0993,511.0,5147.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,600,EN,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,600,EN,0.0489,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,600,EN,0.2116,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,600,EN,,,,,NOT_EVALUABLE,Deviation D2 date mismatch
+2,shared_detection_rate,600,ES,0.1017,582.0,5722.0,fraction,PUBLISHED_DERIVED,E2-S3
+2,shared_detection_rate_conc1,600,ES,0.0,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc2,600,ES,0.0493,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,shared_detection_rate_conc3p,600,ES,0.2196,,,fraction,PUBLISHED_DERIVED,E2-S3 by concurrency
+2,detection_utilization,600,ES,,,,,NOT_EVALUABLE,Deviation D2 date mismatch
+2,median_ci95_width_geomean_m,pooled,n_instruments=1,220.3,,621.0,,PUBLISHED_DERIVED,E2-S5 descriptive
+2,median_ci95_width_geomean_m,pooled,n_instruments=2,414.4,,5128.0,,PUBLISHED_DERIVED,E2-S5 descriptive
+2,median_ci95_width_geomean_m,pooled,n_instruments=3,140.9,,10887.0,,PUBLISHED_DERIVED,E2-S5 descriptive
+2,median_ci95_width_geomean_m,pooled,n_instruments=4,131.8,,6824.0,,PUBLISHED_DERIVED,E2-S5 descriptive
+2,coverage_gain_by_stratum,pooled,concurrency=0,1.0,,2.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,concurrency=1,0.0818,,269.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,concurrency=2,0.0202,,840.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,concurrency=3+,0.0203,,1333.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,range_to_best_m=low (156-1040),0.0237,,548.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,range_to_best_m=mid (1041-1438),0.0219,,547.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,range_to_best_m=high (1439-3797),0.0183,,547.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,depth_m=low (692-1045),0.0128,,548.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,depth_m=mid (1045-1182),0.0274,,547.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,coverage_gain_by_stratum,pooled,depth_m=high (1182-1359),0.0238,,547.0,fraction,PUBLISHED_DERIVED,E2-S6
+2,frame_check_median_angle_deg,"179,216",EE,3.02,,5406.0,,PUBLISHED_DERIVED,QA: DOA vs published position
+2,frame_check_median_angle_deg,"179,216",EW,10.59,,14431.0,,PUBLISHED_DERIVED,QA: DOA vs published position
+3,rmse_c_oi,test2023,,2.107,,3100.0,m/s,MODELED,PRIMARY E3-P
+3,rmse_c_climatology,test2023,,3.356,,3100.0,m/s,MODELED,
+3,diff_ci95_lo,test2023,,-1.563,,,m/s,MODELED,
+3,diff_ci95_hi,test2023,,-0.875,,,m/s,MODELED,
+3,relative_error_reduction,test2023,,0.3722,,,fraction,MODELED,
+3,decision,test2023,,IMPROVEMENT ESTABLISHED,,,,MODELED,
+3,n_test_profiles,test2023,,337,,,count,MODELED,
+3,n_test_floats,test2023,,15,,,count,MODELED,
+3,calibration_coverage95,test2023,,0.9858,,,fraction,MODELED,D7 corrected
+3,S4_spray_targets_rmse_oi,test2023,,2.38,,294.0,m/s,MODELED,
+3,S4_spray_targets_rmse_clim,test2023,,3.027,,294.0,m/s,MODELED,
+3,S5_with_own_float_history_rmse,test2023,,1.823,,,m/s,MODELED,
+3,rmse_c_oi,test2023,depth=10,2.0849,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=10,4.0363,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=10,0.6827,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=10,1.2883,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=10,0.1467,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=10,0.2605,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=25,2.3125,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=25,4.1651,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=25,0.7332,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=25,1.3207,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=25,0.1506,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=25,0.2652,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=50,3.2453,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=50,4.7546,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=50,0.9695,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=50,1.4141,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=50,0.1804,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=50,0.2889,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=75,3.1017,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=75,4.8176,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=75,0.9321,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=75,1.3652,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=75,0.2167,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=75,0.327,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=100,2.6544,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=100,4.6236,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=100,0.8062,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=100,1.3318,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=100,0.2051,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=100,0.2748,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=150,1.6775,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=150,2.4029,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=150,0.5093,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=150,0.6995,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=150,0.1152,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=150,0.1849,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=200,1.0386,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=200,1.341,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=200,0.2965,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=200,0.3761,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=200,0.0568,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=200,0.0955,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=300,1.141,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=300,1.2775,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=300,0.2996,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=300,0.3338,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=300,0.0406,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=300,0.0494,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=400,1.103,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=400,1.1981,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=400,0.2824,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=400,0.3038,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=400,0.037,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=400,0.0446,,310.0,PSU,MODELED,
+3,rmse_c_oi,test2023,depth=500,1.0456,,310.0,m/s,MODELED,
+3,rmse_c_clim,test2023,depth=500,1.076,,310.0,m/s,MODELED,
+3,rmse_T_oi,test2023,depth=500,0.2552,,310.0,degC,MODELED,
+3,rmse_T_clim,test2023,depth=500,0.2646,,310.0,degC,MODELED,
+3,rmse_S_oi,test2023,depth=500,0.0313,,310.0,PSU,MODELED,
+3,rmse_S_clim,test2023,depth=500,0.0359,,310.0,PSU,MODELED,
+3,rmse_c_oi_by_spacing,test2023,nearest=<25 km,1.779,,84.0,m/s,MODELED,
+3,rmse_c_clim_by_spacing,test2023,nearest=<25 km,3.068,,84.0,m/s,MODELED,
+3,rmse_c_oi_by_spacing,test2023,nearest=25-50 km,1.864,,91.0,m/s,MODELED,
+3,rmse_c_clim_by_spacing,test2023,nearest=25-50 km,3.48,,91.0,m/s,MODELED,
+3,rmse_c_oi_by_spacing,test2023,nearest=50-100 km,2.301,,107.0,m/s,MODELED,
+3,rmse_c_clim_by_spacing,test2023,nearest=50-100 km,3.635,,107.0,m/s,MODELED,
+3,rmse_c_oi_by_spacing,test2023,nearest=100-200 km,2.527,,55.0,m/s,MODELED,
+3,rmse_c_clim_by_spacing,test2023,nearest=100-200 km,3.01,,55.0,m/s,MODELED,
+4A,rmse_c,test2023,climatology,3.356,,337.0,m/s,MODELED,
+4A,rmse_c,test2023,satellite_only,2.802,,337.0,m/s,MODELED,
+4A,rmse_c,test2023,in_water_only,2.107,,337.0,m/s,MODELED,PRIMARY E4A-P
+4A,rmse_c,test2023,fused,2.305,,337.0,m/s,MODELED,PRIMARY E4A-P
+4A,fused_minus_in_water,test2023,,0.198,,,m/s,MODELED,
+4A,fused_minus_in_water_ci95_lo,test2023,,0.055,,,m/s,MODELED,
+4A,fused_minus_in_water_ci95_hi,test2023,,0.315,,,m/s,MODELED,
+4A,decision,test2023,,WORSE (NEGATIVE),,,,MODELED,
+4A,satellite_minus_climatology,test2023,,-0.554,,,m/s,MODELED,
+4A,satellite_vs_clim_ci95_lo,test2023,,-0.684,,,m/s,MODELED,
+4A,satellite_vs_clim_ci95_hi,test2023,,-0.417,,,m/s,MODELED,
+4A,satellite_vs_clim_decision,test2023,,IMPROVEMENT ESTABLISHED,,,,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=10,4.036,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=10,1.407,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=10,2.085,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=10,1.312,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=25,4.165,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=25,2.735,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=25,2.312,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=25,2.287,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=50,4.755,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=50,4.324,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=50,3.245,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=50,3.636,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=75,4.818,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=75,4.565,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=75,3.102,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=75,3.693,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=100,4.624,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=100,4.341,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=100,2.654,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=100,3.278,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=150,2.403,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=150,2.246,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=150,1.677,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=150,1.876,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=200,1.341,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=200,1.243,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=200,1.039,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=200,1.103,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=300,1.277,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=300,1.239,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=300,1.141,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=300,1.183,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=400,1.198,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=400,1.184,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=400,1.103,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=400,1.148,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,climatology;depth=500,1.076,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,satellite_only;depth=500,1.072,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,in_water_only;depth=500,1.046,,,m/s,MODELED,
+4A,rmse_c_by_depth,test2023,fused;depth=500,1.052,,,m/s,MODELED,
+4B,closest_approach_distance_km,Fiona2022,,28.7,,,,MEASURED,
+4B,sst10_pre_mean,Fiona2022,,29.582,,69.0,,MEASURED,
+4B,sst10_post_mean,Fiona2022,,29.04,,70.0,,MEASURED,
+4B,sst10_change,Fiona2022,,-0.542,,70.0,,MEASURED,
+4B,sst10_change_ci95_lo,Fiona2022,,-0.678,,,,MEASURED,
+4B,sst10_change_ci95_hi,Fiona2022,,-0.413,,,,MEASURED,
+4B,mld_pre_mean,Fiona2022,,29.556,,69.0,,MEASURED,
+4B,mld_post_mean,Fiona2022,,37.138,,70.0,,MEASURED,
+4B,mld_change,Fiona2022,,7.581,,70.0,,MEASURED,
+4B,mld_change_ci95_lo,Fiona2022,,3.667,,,,MEASURED,
+4B,mld_change_ci95_hi,Fiona2022,,11.459,,,,MEASURED,
+4B,tchp_pre_mean,Fiona2022,,98.175,,69.0,,MEASURED,
+4B,tchp_post_mean,Fiona2022,,77.592,,70.0,,MEASURED,
+4B,tchp_change,Fiona2022,,-20.583,,70.0,,MEASURED,
+4B,tchp_change_ci95_lo,Fiona2022,,-26.311,,,,MEASURED,
+4B,tchp_change_ci95_hi,Fiona2022,,-15.232,,,,MEASURED,
+4B,tchp_pre_baseline_30to7d_mean,Fiona2022,,88.8,,,,MEASURED,"sensitivity, descriptive"
+4B,mur_change_at_glider_degC,Fiona2022,,-0.501,,,,MEASURED,
+4B,mur_track_mean_change_degC,Fiona2022,,-0.574,,22.0,,MEASURED,
+4B,mur_track_max_cooling_degC,Fiona2022,,-1.054,,,,MEASURED,
+4B,tchp_mae_post_storm,Fiona2022,climatology,6.16,,70.0,,MODELED,PRIMARY E4B-P
+4B,tchp_mae_post_storm,Fiona2022,satellite,11.06,,70.0,,MODELED,PRIMARY E4B-P
+4B,tchp_mae_post_storm,Fiona2022,persistence,5.23,,70.0,,MODELED,
+4B,tchp_mae_satellite_minus_climatology,Fiona2022,,4.9,,,,MODELED,
+4B,tchp_mae_diff_ci95_lo,Fiona2022,,2.35,,,,MODELED,
+4B,tchp_mae_diff_ci95_hi,Fiona2022,,7.18,,,,MODELED,
+4B,decision,Fiona2022,,WORSE (single case),,,,MODELED,
+4B,forecast_skill,Fiona2022,,NOT_EVALUABLE,,,,NOT_EVALUABLE,
+6,rmse_c,,F1_500m_every12h,0.728,,609.0,m/s,SIMULATED,PRIMARY E6-P
+6,rmse_c_fiona_window,,F1_500m_every12h,0.763,,,m/s,SIMULATED,
+6,rmse_c_retrospective,,F1_500m_every12h,0.599,,,m/s,SIMULATED,
+6,vertical_travel_m_per_day,,F1_500m_every12h,2004.1,,,m/day,SIMULATED,
+6,n_profiles_to_500m,,F1_500m_every12h,124,,,count,SIMULATED,
+6,rmse_c,,F2_200m_every4.8h,2.006,,609.0,m/s,SIMULATED,
+6,rmse_c_fiona_window,,F2_200m_every4.8h,1.813,,,m/s,SIMULATED,
+6,rmse_c_retrospective,,F2_200m_every4.8h,1.999,,,m/s,SIMULATED,
+6,vertical_travel_m_per_day,,F2_200m_every4.8h,2004.1,,,m/day,SIMULATED,
+6,n_profiles_to_500m,,F2_200m_every4.8h,0,,,count,SIMULATED,
+6,rmse_c,,A1_adaptive,2.688,,609.0,m/s,SIMULATED,PRIMARY E6-P
+6,rmse_c_fiona_window,,A1_adaptive,2.172,,,m/s,SIMULATED,
+6,rmse_c_retrospective,,A1_adaptive,2.685,,,m/s,SIMULATED,
+6,vertical_travel_m_per_day,,A1_adaptive,1202.4,,,m/day,SIMULATED,
+6,n_profiles_to_500m,,A1_adaptive,0,,,count,SIMULATED,
+6,rmse_c,,climatology,2.733,,609.0,m/s,SIMULATED,
+6,rmse_c_fiona_window,,climatology,2.252,,,m/s,SIMULATED,
+6,diff_adaptive_minus_fixed,,,1.96,,,m/s,SIMULATED,
+6,diff_ci95_lo,,,1.711,,,m/s,SIMULATED,
+6,diff_ci95_hi,,,2.196,,,m/s,SIMULATED,
+6,decision,,,WORSE (NEGATIVE),,,,SIMULATED,
+6,theta_selected,,,2.0,,,m/s,SIMULATED,
+6,best_fixed_selected,,,F1_500m_every12h,,,,SIMULATED,
+7,common_coverage_distributed_minus_centralized,,encounter=179,-0.0009,,,fraction,SIMULATED,PRIMARY E7-P nominal
+7,common_coverage_distributed_minus_centralized,,encounter=216,0.0062,,,fraction,SIMULATED,PRIMARY E7-P nominal
+7,common_coverage_distributed_minus_centralized,,encounter=600,0.0024,,,fraction,SIMULATED,PRIMARY E7-P nominal
+7,decision,,,NO MEANINGFUL DIFFERENCE,,,,SIMULATED,
+7,common_coverage,,oracle,0.8601,,2452.0,fraction,SIMULATED,
+7,common_coverage,,loss0;centralized,0.8206,,2452.0,fraction,SIMULATED,1 run (no loss)
+7,node_coverage,,loss0;centralized,0.8206,,2452.0,fraction,SIMULATED,1 run (no loss)
+7,agreement,,loss0;centralized,1.0,,2452.0,fraction,SIMULATED,1 run (no loss)
+7,mean_age_s,,loss0;centralized,24.6458,,2452.0,s,SIMULATED,1 run (no loss)
+7,bytes_per_s,,loss0;centralized,9.7628,,2452.0,B/s,SIMULATED,1 run (no loss)
+7,common_coverage,,loss0;distributed,0.8206,,2452.0,fraction,SIMULATED,1 run (no loss)
+7,node_coverage,,loss0;distributed,0.8206,,2452.0,fraction,SIMULATED,1 run (no loss)
+7,agreement,,loss0;distributed,1.0,,2452.0,fraction,SIMULATED,1 run (no loss)
+7,mean_age_s,,loss0;distributed,24.6458,,2452.0,s,SIMULATED,1 run (no loss)
+7,bytes_per_s,,loss0;distributed,8.5388,,2452.0,B/s,SIMULATED,1 run (no loss)
+7,common_coverage,,nominal;centralized,0.7739,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,nominal;centralized,0.8026,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,nominal;centralized,0.9606,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,nominal;centralized,26.455,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,nominal;centralized,9.6324,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,nominal;distributed,0.7777,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,nominal;distributed,0.8081,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,nominal;distributed,0.9571,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,nominal;distributed,25.8498,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,nominal;distributed,8.5388,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,loss30;centralized,0.5998,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,loss30;centralized,0.7322,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,loss30;centralized,0.8089,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,loss30;centralized,32.4761,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,loss30;centralized,9.2049,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,loss30;distributed,0.6644,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,loss30;distributed,0.7666,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,loss30;distributed,0.8451,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,loss30;distributed,29.4833,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,loss30;distributed,8.5388,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,loss50;centralized,0.3132,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,loss50;centralized,0.589,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,loss50;centralized,0.5676,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,loss50;centralized,44.7417,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,loss50;centralized,8.4964,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,loss50;distributed,0.4847,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,loss50;distributed,0.6872,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,loss50;distributed,0.6732,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,loss50;distributed,36.1645,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,loss50;distributed,8.5388,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,cap12.5;centralized,0.2283,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,cap12.5;centralized,0.3162,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,cap12.5;centralized,0.6953,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,cap12.5;centralized,69.4827,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,cap12.5;centralized,9.6281,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,cap12.5;distributed,0.315,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,cap12.5;distributed,0.3887,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,cap12.5;distributed,0.836,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,cap12.5;distributed,80.6717,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,cap12.5;distributed,8.5388,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,cap250;centralized,0.7733,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,cap250;centralized,0.8024,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,cap250;centralized,0.9599,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,cap250;centralized,26.4771,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,cap250;centralized,9.6305,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,cap250;distributed,0.7781,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,cap250;distributed,0.8082,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,cap250;distributed,0.9575,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,cap250;distributed,25.8476,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,cap250;distributed,8.5388,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,hub_outage;centralized,0.547,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,hub_outage;centralized,0.5692,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,hub_outage;centralized,0.9693,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,hub_outage;centralized,40.8499,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,hub_outage;centralized,8.0598,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,common_coverage,,hub_outage;distributed,0.5517,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,node_coverage,,hub_outage;distributed,0.6774,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,agreement,,hub_outage;distributed,0.8274,,2452.0,fraction,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,mean_age_s,,hub_outage;distributed,36.3981,,2452.0,s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+7,bytes_per_s,,hub_outage;distributed,7.3184,,2452.0,B/s,SIMULATED,pooled over encounters by whale-bins; 200 runs
+8,partA_rmse_c,,F1,1.796,,183.0,m/s,SIMULATED,
+8,partA_km_moved_per_node_per_week,,F1,0.0,,,km,SIMULATED,
+8,partA_messages,,F1,0,,,count,SIMULATED,
+8,partA_rmse_c,,F4,1.358,,183.0,m/s,SIMULATED,PRIMARY E8-P
+8,partA_km_moved_per_node_per_week,,F4,0.0,,,km,SIMULATED,
+8,partA_messages,,F4,0,,,count,SIMULATED,
+8,partA_rmse_c,,A4i,1.355,,183.0,m/s,SIMULATED,
+8,partA_km_moved_per_node_per_week,,A4i,53.9,,,km,SIMULATED,
+8,partA_messages,,A4i,0,,,count,SIMULATED,
+8,partA_rmse_c,,A4c,1.267,,183.0,m/s,SIMULATED,PRIMARY E8-P
+8,partA_km_moved_per_node_per_week,,A4c,52.7,,,km,SIMULATED,
+8,partA_messages,,A4c,208,,,count,SIMULATED,
+8,partA_rmse_c,,A4c_loss30,1.21,,183.0,m/s,SIMULATED,
+8,partA_km_moved_per_node_per_week,,A4c_loss30,52.9,,,km,SIMULATED,
+8,partA_messages,,A4c_loss30,208,,,count,SIMULATED,
+8,partA_rmse_c,,no_network_climatology,1.963,,183.0,m/s,SIMULATED,
+8,partA_diff,,A4c_vs_F4 (PRIMARY),-0.0908,,,m/s,SIMULATED,CI -0.1810 to +0.0023
+8,partA_rel_reduction,,A4c_vs_F4 (PRIMARY),0.0669,,,fraction,SIMULATED,
+8,partA_decision,,A4c_vs_F4 (PRIMARY),NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8,partA_diff,,F4_vs_F1,-0.438,,,m/s,SIMULATED,CI -0.5194 to -0.3518
+8,partA_rel_reduction,,F4_vs_F1,0.2439,,,fraction,SIMULATED,
+8,partA_decision,,F4_vs_F1,IMPROVEMENT ESTABLISHED,,,,SIMULATED,
+8,partA_diff,,A4i_vs_F4,-0.0027,,,m/s,SIMULATED,CI -0.0779 to +0.0700
+8,partA_rel_reduction,,A4i_vs_F4,0.002,,,fraction,SIMULATED,
+8,partA_decision,,A4i_vs_F4,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8,partA_diff,,A4c_vs_A4i,-0.088,,,m/s,SIMULATED,CI -0.1612 to -0.0191
+8,partA_rel_reduction,,A4c_vs_A4i,0.065,,,fraction,SIMULATED,
+8,partA_decision,,A4c_vs_A4i,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8,partA_diff,,A4c_loss30_vs_A4c,-0.0574,,,m/s,SIMULATED,CI -0.1091 to -0.0099
+8,partA_rel_reduction,,A4c_loss30_vs_A4c,0.0453,,,fraction,SIMULATED,
+8,partA_decision,,A4c_loss30_vs_A4c,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8,partA_best_fixed_four,,,"square 200 km at [32.25, -123.25]",,,,SIMULATED,
+8,partB_share_2plus_nodes,,single,0.0,,43310.0,fraction,SIMULATED,optimistic detection model
+8,partB_share_1plus_node,,single,0.8839,,43310.0,fraction,SIMULATED,
+8,partB_share_2plus_nodes,,square_500m,0.9899,,43310.0,fraction,SIMULATED,optimistic detection model
+8,partB_share_1plus_node,,square_500m,0.9992,,43310.0,fraction,SIMULATED,
+8,partB_share_2plus_nodes,,square_1000m,0.9867,,43310.0,fraction,SIMULATED,optimistic detection model
+8,partB_share_1plus_node,,square_1000m,0.9992,,43310.0,fraction,SIMULATED,
+8,partB_share_2plus_nodes,,square_2000m,0.9548,,43310.0,fraction,SIMULATED,optimistic detection model
+8,partB_share_1plus_node,,square_2000m,0.9974,,43310.0,fraction,SIMULATED,
+8,partB_share_2plus_nodes,,square_3000m,0.8256,,43310.0,fraction,SIMULATED,optimistic detection model
+8,partB_share_1plus_node,,square_3000m,0.9774,,43310.0,fraction,SIMULATED,
+8,partB_best_layout_train,,,square_500m,,,,SIMULATED,
+8C,tuned_L_km,,R1,50.0,,,,MODELED,
+8C,tuned_T_d,,R1,10.0,,,,MODELED,
+8C,n_cells,,R1,767,,,,MODELED,
+8C,best_fixed_four,,R1,"square 150 km at [30.5, 237.0]",,,,SIMULATED,
+8C,variability_tune_rms_step_change,,R1,2.37,,,m/s,MODELED,
+8C,rmse_c,,R1 F1,3.737,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R1 F1,0.0,,,km,SIMULATED,
+8C,rmse_c,,R1 F4,3.625,,,m/s,SIMULATED,PRIMARY E8C-P
+8C,km_moved_per_node_per_step,,R1 F4,0.0,,,km,SIMULATED,
+8C,rmse_c,,R1 A4c_var,3.51,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R1 A4c_var,58.1,,,km,SIMULATED,
+8C,rmse_c,,R1 A4c_err,3.527,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R1 A4c_err,55.3,,,km,SIMULATED,
+8C,rmse_c,,R1 A4c_sat,3.555,,,m/s,SIMULATED,PRIMARY E8C-P
+8C,km_moved_per_node_per_step,,R1 A4c_sat,55.9,,,km,SIMULATED,
+8C,rmse_c,,R1 A4c_sat_loss30,3.542,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R1 A4c_sat_loss30,55.8,,,km,SIMULATED,
+8C,rmse_c,,R1 no_network_background,3.832,,,m/s,SIMULATED,
+8C,diff,,"R1 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",-0.0697,,,m/s,SIMULATED,CI98.33 -0.1254 to -0.0171
+8C,rel_reduction,,"R1 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",0.0192,,,fraction,SIMULATED,
+8C,decision,,"R1 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R1 A4c_err_vs_F4,-0.0981,,,m/s,SIMULATED,CI95.00 -0.1635 to -0.0294
+8C,rel_reduction,,R1 A4c_err_vs_F4,0.027,,,fraction,SIMULATED,
+8C,decision,,R1 A4c_err_vs_F4,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R1 A4c_var_vs_F4,-0.1152,,,m/s,SIMULATED,CI95.00 -0.1863 to -0.0488
+8C,rel_reduction,,R1 A4c_var_vs_F4,0.0318,,,fraction,SIMULATED,
+8C,decision,,R1 A4c_var_vs_F4,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R1 A4c_sat_vs_A4c_var,0.0454,,,m/s,SIMULATED,CI95.00 -0.0183 to +0.1229
+8C,rel_reduction,,R1 A4c_sat_vs_A4c_var,-0.0129,,,fraction,SIMULATED,
+8C,decision,,R1 A4c_sat_vs_A4c_var,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R1 A4c_sat_loss30_vs_A4c_sat,-0.0139,,,m/s,SIMULATED,CI95.00 -0.0744 to +0.0487
+8C,rel_reduction,,R1 A4c_sat_loss30_vs_A4c_sat,0.0039,,,fraction,SIMULATED,
+8C,decision,,R1 A4c_sat_loss30_vs_A4c_sat,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R1 F4_vs_F1,-0.112,,,m/s,SIMULATED,CI95.00 -0.1669 to -0.0577
+8C,rel_reduction,,R1 F4_vs_F1,0.03,,,fraction,SIMULATED,
+8C,decision,,R1 F4_vs_F1,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,tuned_L_km,,R2,50.0,,,,MODELED,
+8C,tuned_T_d,,R2,10.0,,,,MODELED,
+8C,n_cells,,R2,678,,,,MODELED,
+8C,best_fixed_four,,R2,"square 150 km at [26.0, 272.0]",,,,SIMULATED,
+8C,variability_tune_rms_step_change,,R2,3.104,,,m/s,MODELED,
+8C,rmse_c,,R2 F1,8.104,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R2 F1,0.0,,,km,SIMULATED,
+8C,rmse_c,,R2 F4,7.38,,,m/s,SIMULATED,PRIMARY E8C-P
+8C,km_moved_per_node_per_step,,R2 F4,0.0,,,km,SIMULATED,
+8C,rmse_c,,R2 A4c_var,7.278,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R2 A4c_var,58.5,,,km,SIMULATED,
+8C,rmse_c,,R2 A4c_err,6.851,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R2 A4c_err,56.3,,,km,SIMULATED,
+8C,rmse_c,,R2 A4c_sat,7.776,,,m/s,SIMULATED,PRIMARY E8C-P
+8C,km_moved_per_node_per_step,,R2 A4c_sat,56.6,,,km,SIMULATED,
+8C,rmse_c,,R2 A4c_sat_loss30,7.494,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R2 A4c_sat_loss30,56.8,,,km,SIMULATED,
+8C,rmse_c,,R2 no_network_background,8.562,,,m/s,SIMULATED,
+8C,diff,,"R2 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",0.3964,,,m/s,SIMULATED,CI98.33 +0.0938 to +0.7018
+8C,rel_reduction,,"R2 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",-0.0537,,,fraction,SIMULATED,
+8C,decision,,"R2 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",WORSE,,,,SIMULATED,
+8C,diff,,R2 A4c_err_vs_F4,-0.5285,,,m/s,SIMULATED,CI95.00 -0.8875 to -0.2089
+8C,rel_reduction,,R2 A4c_err_vs_F4,0.0716,,,fraction,SIMULATED,
+8C,decision,,R2 A4c_err_vs_F4,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R2 A4c_var_vs_F4,-0.1013,,,m/s,SIMULATED,CI95.00 -0.4327 to +0.2476
+8C,rel_reduction,,R2 A4c_var_vs_F4,0.0137,,,fraction,SIMULATED,
+8C,decision,,R2 A4c_var_vs_F4,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R2 A4c_sat_vs_A4c_var,0.4977,,,m/s,SIMULATED,CI95.00 +0.2069 to +0.7891
+8C,rel_reduction,,R2 A4c_sat_vs_A4c_var,-0.0684,,,fraction,SIMULATED,
+8C,decision,,R2 A4c_sat_vs_A4c_var,WORSE,,,,SIMULATED,
+8C,diff,,R2 A4c_sat_loss30_vs_A4c_sat,-0.2824,,,m/s,SIMULATED,CI95.00 -0.3864 to -0.1729
+8C,rel_reduction,,R2 A4c_sat_loss30_vs_A4c_sat,0.0363,,,fraction,SIMULATED,
+8C,decision,,R2 A4c_sat_loss30_vs_A4c_sat,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R2 F4_vs_F1,-0.7241,,,m/s,SIMULATED,CI95.00 -0.8677 to -0.5899
+8C,rel_reduction,,R2 F4_vs_F1,0.0894,,,fraction,SIMULATED,
+8C,decision,,R2 F4_vs_F1,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,tuned_L_km,,R3,50.0,,,,MODELED,
+8C,tuned_T_d,,R3,10.0,,,,MODELED,
+8C,n_cells,,R3,738,,,,MODELED,
+8C,best_fixed_four,,R3,"square 100 km at [37.5, 288.0]",,,,SIMULATED,
+8C,variability_tune_rms_step_change,,R3,4.99,,,m/s,MODELED,
+8C,rmse_c,,R3 F1,6.368,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R3 F1,0.0,,,km,SIMULATED,
+8C,rmse_c,,R3 F4,5.979,,,m/s,SIMULATED,PRIMARY E8C-P
+8C,km_moved_per_node_per_step,,R3 F4,0.0,,,km,SIMULATED,
+8C,rmse_c,,R3 A4c_var,6.095,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R3 A4c_var,57.5,,,km,SIMULATED,
+8C,rmse_c,,R3 A4c_err,5.561,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R3 A4c_err,53.4,,,km,SIMULATED,
+8C,rmse_c,,R3 A4c_sat,5.512,,,m/s,SIMULATED,PRIMARY E8C-P
+8C,km_moved_per_node_per_step,,R3 A4c_sat,53.9,,,km,SIMULATED,
+8C,rmse_c,,R3 A4c_sat_loss30,5.557,,,m/s,SIMULATED,
+8C,km_moved_per_node_per_step,,R3 A4c_sat_loss30,53.2,,,km,SIMULATED,
+8C,rmse_c,,R3 no_network_background,6.639,,,m/s,SIMULATED,
+8C,diff,,"R3 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",-0.4673,,,m/s,SIMULATED,CI98.33 -0.8548 to -0.0747
+8C,rel_reduction,,"R3 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",0.0781,,,fraction,SIMULATED,
+8C,decision,,"R3 A4c_sat_vs_F4 (PRIMARY, Bonferroni 98.33%)",NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R3 A4c_err_vs_F4,-0.4188,,,m/s,SIMULATED,CI95.00 -0.6337 to -0.2238
+8C,rel_reduction,,R3 A4c_err_vs_F4,0.07,,,fraction,SIMULATED,
+8C,decision,,R3 A4c_err_vs_F4,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R3 A4c_var_vs_F4,0.1152,,,m/s,SIMULATED,CI95.00 -0.0181 to +0.2270
+8C,rel_reduction,,R3 A4c_var_vs_F4,-0.0193,,,fraction,SIMULATED,
+8C,decision,,R3 A4c_var_vs_F4,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R3 A4c_sat_vs_A4c_var,-0.5825,,,m/s,SIMULATED,CI95.00 -0.8731 to -0.2846
+8C,rel_reduction,,R3 A4c_sat_vs_A4c_var,0.0956,,,fraction,SIMULATED,
+8C,decision,,R3 A4c_sat_vs_A4c_var,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R3 A4c_sat_loss30_vs_A4c_sat,0.0445,,,m/s,SIMULATED,CI95.00 -0.0792 to +0.2017
+8C,rel_reduction,,R3 A4c_sat_loss30_vs_A4c_sat,-0.0081,,,fraction,SIMULATED,
+8C,decision,,R3 A4c_sat_loss30_vs_A4c_sat,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+8C,diff,,R3 F4_vs_F1,-0.3892,,,m/s,SIMULATED,CI95.00 -0.4785 to -0.2971
+8C,rel_reduction,,R3 F4_vs_F1,0.0611,,,fraction,SIMULATED,
+8C,decision,,R3 F4_vs_F1,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+9,tuned_L_km,,R2,50.0,,,,MODELED,
+9,tuned_T_d,,R2,3.0,,,,MODELED,
+9,n_cells,,R2,710,,,,MODELED,
+9,tuned_L_km,,R3,50.0,,,,MODELED,
+9,tuned_T_d,,R3,3.0,,,,MODELED,
+9,n_cells,,R3,744,,,,MODELED,
+9,t100_rmse,,CLIM,2.04,,,C,SIMULATED,
+9,t100_rmse_pre,,CLIM,2.043,,,C,SIMULATED,
+9,tchp_rmse,,CLIM,27.898,,,kJ/cm2,SIMULATED,
+9,c_rmse,,CLIM,6.071,,,m/s,SIMULATED,
+9,t100_rmse_R2,,CLIM,1.928,,,C,SIMULATED,
+9,t100_rmse_R3,,CLIM,2.119,,,C,SIMULATED,
+9,t100_rmse,,FIELD16_SAT,1.414,,,C,SIMULATED,PRIMARY
+9,t100_rmse_pre,,FIELD16_SAT,1.401,,,C,SIMULATED,
+9,tchp_rmse,,FIELD16_SAT,22.012,,,kJ/cm2,SIMULATED,
+9,c_rmse,,FIELD16_SAT,4.446,,,m/s,SIMULATED,
+9,t100_rmse_R2,,FIELD16_SAT,1.392,,,C,SIMULATED,
+9,t100_rmse_R3,,FIELD16_SAT,1.43,,,C,SIMULATED,
+9,t100_rmse,,FIELD16_noSAT,1.601,,,C,SIMULATED,
+9,t100_rmse_pre,,FIELD16_noSAT,1.572,,,C,SIMULATED,
+9,tchp_rmse,,FIELD16_noSAT,23.483,,,kJ/cm2,SIMULATED,
+9,c_rmse,,FIELD16_noSAT,4.797,,,m/s,SIMULATED,
+9,t100_rmse_R2,,FIELD16_noSAT,1.398,,,C,SIMULATED,
+9,t100_rmse_R3,,FIELD16_noSAT,1.734,,,C,SIMULATED,
+9,t100_rmse,,FIELD36_SAT,0.939,,,C,SIMULATED,
+9,t100_rmse_pre,,FIELD36_SAT,0.953,,,C,SIMULATED,
+9,tchp_rmse,,FIELD36_SAT,16.265,,,kJ/cm2,SIMULATED,
+9,c_rmse,,FIELD36_SAT,2.999,,,m/s,SIMULATED,
+9,t100_rmse_R2,,FIELD36_SAT,0.884,,,C,SIMULATED,
+9,t100_rmse_R3,,FIELD36_SAT,0.978,,,C,SIMULATED,
+9,t100_rmse,,FIELD9_SAT,1.554,,,C,SIMULATED,
+9,t100_rmse_pre,,FIELD9_SAT,1.534,,,C,SIMULATED,
+9,tchp_rmse,,FIELD9_SAT,22.564,,,kJ/cm2,SIMULATED,
+9,c_rmse,,FIELD9_SAT,4.864,,,m/s,SIMULATED,
+9,t100_rmse_R2,,FIELD9_SAT,1.513,,,C,SIMULATED,
+9,t100_rmse_R3,,FIELD9_SAT,1.584,,,C,SIMULATED,
+9,t100_rmse,,SAT_clear,1.755,,,C,SIMULATED,
+9,t100_rmse_pre,,SAT_clear,1.808,,,C,SIMULATED,
+9,tchp_rmse,,SAT_clear,24.41,,,kJ/cm2,SIMULATED,
+9,c_rmse,,SAT_clear,5.515,,,m/s,SIMULATED,
+9,t100_rmse_R2,,SAT_clear,1.924,,,C,SIMULATED,
+9,t100_rmse_R3,,SAT_clear,1.619,,,C,SIMULATED,
+9,t100_rmse,,SAT_obscured,1.794,,,C,SIMULATED,PRIMARY
+9,t100_rmse_pre,,SAT_obscured,1.814,,,C,SIMULATED,
+9,tchp_rmse,,SAT_obscured,24.747,,,kJ/cm2,SIMULATED,
+9,c_rmse,,SAT_obscured,5.605,,,m/s,SIMULATED,
+9,t100_rmse_R2,,SAT_obscured,1.925,,,C,SIMULATED,
+9,t100_rmse_R3,,SAT_obscured,1.692,,,C,SIMULATED,
+9,t100_rmse,,SURF16_SAT,1.765,,,C,SIMULATED,
+9,t100_rmse_pre,,SURF16_SAT,1.794,,,C,SIMULATED,
+9,tchp_rmse,,SURF16_SAT,24.509,,,kJ/cm2,SIMULATED,
+9,c_rmse,,SURF16_SAT,5.545,,,m/s,SIMULATED,
+9,t100_rmse_R2,,SURF16_SAT,1.925,,,C,SIMULATED,
+9,t100_rmse_R3,,SURF16_SAT,1.638,,,C,SIMULATED,
+9,t100_rmse,,TGT16_SAT,1.521,,,C,SIMULATED,
+9,t100_rmse_pre,,TGT16_SAT,1.648,,,C,SIMULATED,
+9,tchp_rmse,,TGT16_SAT,22.752,,,kJ/cm2,SIMULATED,
+9,c_rmse,,TGT16_SAT,4.828,,,m/s,SIMULATED,
+9,t100_rmse_R2,,TGT16_SAT,1.57,,,C,SIMULATED,
+9,t100_rmse_R3,,TGT16_SAT,1.484,,,C,SIMULATED,
+9,t100_rmse,,TGT2_SAT,1.711,,,C,SIMULATED,PRIMARY
+9,t100_rmse_pre,,TGT2_SAT,1.765,,,C,SIMULATED,
+9,tchp_rmse,,TGT2_SAT,23.892,,,kJ/cm2,SIMULATED,
+9,c_rmse,,TGT2_SAT,5.398,,,m/s,SIMULATED,
+9,t100_rmse_R2,,TGT2_SAT,1.825,,,C,SIMULATED,
+9,t100_rmse_R3,,TGT2_SAT,1.623,,,C,SIMULATED,
+9,diff,,P1 FIELD16_SAT vs TGT2_SAT,-0.2972,,,,SIMULATED,CI97.5 -0.4850 to -0.1422
+9,rel_reduction,,P1 FIELD16_SAT vs TGT2_SAT,0.1737,,,fraction,SIMULATED,
+9,decision,,P1 FIELD16_SAT vs TGT2_SAT,IMPROVEMENT ESTABLISHED,,,,SIMULATED,
+9,diff,,P2 FIELD16_SAT vs SAT_obscured,-0.3801,,,,SIMULATED,CI97.5 -0.5274 to -0.2664
+9,rel_reduction,,P2 FIELD16_SAT vs SAT_obscured,0.2118,,,fraction,SIMULATED,
+9,decision,,P2 FIELD16_SAT vs SAT_obscured,IMPROVEMENT ESTABLISHED,,,,SIMULATED,
+9,diff,,SAT_obscured vs SAT_clear,0.0393,,,,SIMULATED,CI95.0 +0.0013 to +0.0881
+9,rel_reduction,,SAT_obscured vs SAT_clear,-0.0224,,,fraction,SIMULATED,
+9,decision,,SAT_obscured vs SAT_clear,WORSE,,,,SIMULATED,
+9,diff,,FIELD16_SAT vs FIELD16_noSAT,-0.1865,,,,SIMULATED,CI95.0 -0.3108 to -0.0329
+9,rel_reduction,,FIELD16_SAT vs FIELD16_noSAT,0.1165,,,fraction,SIMULATED,
+9,decision,,FIELD16_SAT vs FIELD16_noSAT,IMPROVEMENT ESTABLISHED,,,,SIMULATED,
+9,diff,,FIELD16_SAT vs SURF16_SAT,-0.3509,,,,SIMULATED,CI95.0 -0.5029 to -0.2253
+9,rel_reduction,,FIELD16_SAT vs SURF16_SAT,0.1988,,,fraction,SIMULATED,
+9,decision,,FIELD16_SAT vs SURF16_SAT,IMPROVEMENT ESTABLISHED,,,,SIMULATED,
+9,diff,,FIELD16_SAT vs TGT16_SAT,-0.1072,,,,SIMULATED,CI95.0 -0.2198 to -0.0016
+9,rel_reduction,,FIELD16_SAT vs TGT16_SAT,0.0704,,,fraction,SIMULATED,
+9,decision,,FIELD16_SAT vs TGT16_SAT,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+9,diff,,FIELD36_SAT vs FIELD16_SAT,-0.4747,,,,SIMULATED,CI95.0 -0.6477 to -0.2804
+9,rel_reduction,,FIELD36_SAT vs FIELD16_SAT,0.3357,,,fraction,SIMULATED,
+9,decision,,FIELD36_SAT vs FIELD16_SAT,SUBSTANTIAL IMPROVEMENT,,,,SIMULATED,
+9,diff,,FIELD16_SAT vs FIELD9_SAT,-0.1403,,,,SIMULATED,CI95.0 -0.1878 to -0.0903
+9,rel_reduction,,FIELD16_SAT vs FIELD9_SAT,0.0903,,,fraction,SIMULATED,
+9,decision,,FIELD16_SAT vs FIELD9_SAT,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+9,diff,,SAT_obscured vs CLIM,-0.2462,,,,SIMULATED,CI95.0 -0.4290 to -0.0353
+9,rel_reduction,,SAT_obscured vs CLIM,0.1206,,,fraction,SIMULATED,
+9,decision,,SAT_obscured vs CLIM,IMPROVEMENT ESTABLISHED,,,,SIMULATED,
+9,diff,,P1 pre-storm days,-0.3642,,,,SIMULATED,CI95.0 -0.5345 to -0.2103
+9,rel_reduction,,P1 pre-storm days,0.2064,,,fraction,SIMULATED,
+9,decision,,P1 pre-storm days,IMPROVEMENT ESTABLISHED,,,,SIMULATED,
+9,diff,,P1 TCHP,-1.8802,,,,SIMULATED,CI95.0 -3.5603 to +0.7743
+9,rel_reduction,,P1 TCHP,0.0787,,,fraction,SIMULATED,
+9,decision,,P1 TCHP,NO ESTABLISHED IMPROVEMENT,,,,SIMULATED,
+9,diff,,P1 sound speed 0-300 m,-0.9523,,,,SIMULATED,CI95.0 -1.6219 to -0.4504
+9,rel_reduction,,P1 sound speed 0-300 m,0.1764,,,fraction,SIMULATED,
+9,decision,,P1 sound speed 0-300 m,IMPROVEMENT ESTABLISHED,,,,SIMULATED,
+9,rel_reduction,,POST HOC FIELD36_SAT vs TGT2_SAT,0.451,,,fraction,SIMULATED,post hoc; CI95 diff -1.072 to -0.545 C
+9,rel_reduction,,POST HOC FIELD36_SAT vs SAT_obscured,0.476,,,fraction,SIMULATED,post hoc; CI95 diff -1.117 to -0.649 C
+9,n_test_storm_entries,,all,13,,,,MEASURED,
+10,median_relative_improvement_vs_operational,,N=20,0.47,,74,percent,SIMULATED,95% CI 0.03 to 1.01; imported
+10,median_relative_improvement_vs_operational,,N=40,3.36,,74,percent,SIMULATED,95% CI 1.64 to 4.64; imported
+10,median_relative_improvement_vs_operational,,N=80,7.52,,74,percent,SIMULATED,95% CI 5.71 to 9.95; imported
+10,median_relative_improvement_vs_operational,,N=160,12.89,,74,percent,SIMULATED,95% CI 9.64 to 18.02; imported
+10,median_relative_improvement_vs_operational,,N=320,21.58,,74,percent,SIMULATED,95% CI 17.77 to 25.99; imported
+10,median_relative_improvement_vs_operational,,N=640,28.71,,74,percent,SIMULATED,95% CI 25.01 to 32.96; imported
+10,median_relative_improvement_vs_operational,,N=1000,34.85,,74,percent,SIMULATED,95% CI 30.61 to 38.03; imported
+10,median_relative_improvement_vs_operational,,N=1500,43.55,,74,percent,SIMULATED,95% CI 38.25 to 49.05; imported
+10,median_relative_improvement_vs_operational,,N=2000,49.9,,74,percent,SIMULATED,95% CI 45.05 to 53.52; imported
+10,primary_p_value,,N=20 vs GOFS,0.0017,,74,p,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,placement_vs_uniform_median_advantage,,N=20,0.15,,74,percent,SIMULATED,CI -0.21 to 0.85; p=0.39
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=20 m,0.51,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=30 m,1.57,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=40 m,2.75,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=50 m,4.22,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=60 m,5.54,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=70 m,7.13,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=80 m,8.26,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=90 m,9.07,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=100 m,10.34,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=110 m,13.08,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=120 m,14.8,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=130 m,16.73,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=140 m,19.44,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+10,median_relative_improvement_by_max_profile_depth,,N=320 depth<=150 m,21.58,,74,percent,SIMULATED,"imported; GOFS background, GLORYS truth"
+11,rmse_20_150m,,GOFS,1.504,,17,C,SIMULATED,PRIMARY
+11,rmse_20_150m,,FIELD16,1.045,,17,C,SIMULATED,PRIMARY
+11,rmse_20_150m,,FIELD36,0.977,,17,C,SIMULATED,
+11,rmse_20_150m,,FIELD16_noise,1.049,,17,C,SIMULATED,
+11,rmse_20_150m,,FIELD36_noise,0.979,,17,C,SIMULATED,
+11,rel_reduction,,PRIMARY FIELD16 vs GOFS,0.3051,,17,fraction,SIMULATED,"CI95 diff -0.797 to -0.146; 14 better, 3 worse"
+11,decision,,PRIMARY FIELD16 vs GOFS,SUBSTANTIAL IMPROVEMENT,,17,,SIMULATED,
+11,median_entry_rel,,PRIMARY FIELD16 vs GOFS,0.3202,,17,fraction,SIMULATED,
+11,rel_reduction,,FIELD36 vs GOFS,0.3502,,17,fraction,SIMULATED,"CI95 diff -0.714 to -0.325; 15 better, 2 worse"
+11,decision,,FIELD36 vs GOFS,SUBSTANTIAL IMPROVEMENT,,17,,SIMULATED,
+11,median_entry_rel,,FIELD36 vs GOFS,0.3756,,17,fraction,SIMULATED,
+11,rel_reduction,,FIELD36 vs FIELD16,0.0648,,17,fraction,SIMULATED,"CI95 diff -0.202 to +0.086; 11 better, 6 worse"
+11,decision,,FIELD36 vs FIELD16,NO ESTABLISHED IMPROVEMENT,,17,,SIMULATED,
+11,median_entry_rel,,FIELD36 vs FIELD16,0.1425,,17,fraction,SIMULATED,
+11,rel_reduction,,FIELD16_noise vs GOFS,0.3029,,17,fraction,SIMULATED,"CI95 diff -0.792 to -0.144; 14 better, 3 worse"
+11,decision,,FIELD16_noise vs GOFS,SUBSTANTIAL IMPROVEMENT,,17,,SIMULATED,
+11,median_entry_rel,,FIELD16_noise vs GOFS,0.3165,,17,fraction,SIMULATED,
+11,rel_reduction,,FIELD36_noise vs GOFS,0.3492,,17,fraction,SIMULATED,"CI95 diff -0.714 to -0.324; 15 better, 2 worse"
+11,decision,,FIELD36_noise vs GOFS,SUBSTANTIAL IMPROVEMENT,,17,,SIMULATED,
+11,median_entry_rel,,FIELD36_noise vs GOFS,0.3661,,17,fraction,SIMULATED,
+11,rmse_20_150m_field,,R2 GOFS,1.327,,17,C,SIMULATED,
+11,rmse_20_150m_field,,R2 FIELD16,0.978,,17,C,SIMULATED,
+11,rmse_20_150m_field,,R2 FIELD36,0.75,,17,C,SIMULATED,
+11,rmse_20_150m_field,,R3 GOFS,2.489,,17,C,SIMULATED,
+11,rmse_20_150m_field,,R3 FIELD16,1.751,,17,C,SIMULATED,
+11,rmse_20_150m_field,,R3 FIELD36,1.793,,17,C,SIMULATED,
+11,rmse_20_150m_field,,RC GOFS,0.909,,17,C,SIMULATED,
+11,rmse_20_150m_field,,RC FIELD16,0.544,,17,C,SIMULATED,
+11,rmse_20_150m_field,,RC FIELD36,0.443,,17,C,SIMULATED,

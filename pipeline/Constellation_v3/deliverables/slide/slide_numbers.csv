@@ -1,0 +1,9 @@
+experiment,metric,note_filter,value
+B2,rmse_GOFS,,1.5040681626999084
+B2,rmse_DRIFT16,,1.3647975290097232
+B2,rmse_HOLD16,,1.0451806398760866
+B2,rel_reduction,PRIMARY HOLD16 vs DRIFT16,0.23418630407804583
+A1,blind_share_track_points_50km_48h,,0.9716088328075709
+A2,share_ri_under_48h,PRIMARY,0.625
+C1,cost_ratio,season_183d; pessimistic; Gliders,3.693383453230771
+C1,cost_ratio,season_183d; central; Gliders,10.785595303860628

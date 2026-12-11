@@ -1,0 +1,49 @@
+experiment,metric,value,ci_lo,ci_hi,n,n_clusters,unit,evidence_class,note
+A1,n_track_points,5706.0,,,,,count,MEASURED,
+A1,n_storms,274.0,,,,,count,MEASURED,
+A1,n_ri_onsets,91.0,,,,,count,MEASURED,
+A1,n_profiles_used,1073857.0,,,,,count,MEASURED,
+A1,n_profiles_Argo,335619.0,,,,,count,MEASURED,
+A1,n_profiles_Glider (IOOS DAC),655511.0,,,,,count,MEASURED,
+A1,n_profiles_WOD CTD,4069.0,,,,,count,MEASURED,
+A1,n_profiles_WOD XBT/AXBT,3124.0,,,,,count,MEASURED,
+A1,n_profiles_WOD glider,71556.0,,,,,count,MEASURED,
+A1,n_profiles_WOD moored buoy,3978.0,,,,,count,MEASURED,
+A1,blind_share_track_points_50km_48h,0.9716088328075709,0.9658749151936494,0.9767655119815689,5706.0,274.0,share,MEASURED,PRIMARY
+A1,blind_share_ri_onsets_50km_48h,1.0,1.0,1.0,91.0,74.0,share,MEASURED,CO-PRIMARY
+A1,blind_share_track_points_over_water_50km_48h,0.9692073750237598,0.9631204710144928,0.9749901734221565,5261.0,274.0,share,MEASURED,secondary
+A1,blind_share_track_points_25km_48h,0.9921135646687698,0.9895196318972374,0.9945830498330289,5706.0,274.0,share,MEASURED,sensitivity
+A1,blind_share_ri_onsets_25km_48h,1.0,1.0,1.0,91.0,74.0,share,MEASURED,sensitivity
+A1,blind_share_track_points_100km_48h,0.9011566771819137,0.8886374262427424,0.913386054081577,5706.0,274.0,share,MEASURED,sensitivity
+A1,blind_share_ri_onsets_100km_48h,0.945054945054945,0.8947241902834008,0.9887671660424469,91.0,74.0,share,MEASURED,sensitivity
+A1,blind_share_track_points_50km_24h,0.9833508587451805,0.9787655772327367,0.9874226302101908,5706.0,274.0,share,MEASURED,sensitivity
+A1,blind_share_ri_onsets_50km_24h,1.0,1.0,1.0,91.0,74.0,share,MEASURED,sensitivity
+A1,blind_share_track_points_50km_72h,0.9596915527514897,0.9532064660599427,0.9658246296324965,5706.0,274.0,share,MEASURED,sensitivity
+A1,blind_share_ri_onsets_50km_72h,1.0,1.0,1.0,91.0,74.0,share,MEASURED,sensitivity
+A1,blind_share_region_Caribbean,0.9662921348314607,0.9477501065984437,0.9819127281820456,712.0,81.0,share,MEASURED,secondary by region
+A1,blind_share_region_Gulf of Mexico,0.9431554524361949,0.9226128492585779,0.9626058306934376,862.0,86.0,share,MEASURED,secondary by region
+A1,blind_share_region_Main Development Region,0.9772905246671887,0.968861564083997,0.9853792204616975,1277.0,104.0,share,MEASURED,secondary by region
+A1,blind_share_region_Other,0.9871031746031746,0.9798875069501444,0.9938020179306719,1008.0,96.0,share,MEASURED,secondary by region
+A1,blind_share_region_Western Atlantic and US East Coast,0.9745533297238765,0.9662893579955337,0.9819011339475548,1847.0,166.0,share,MEASURED,secondary by region
+A1,blind_share_year_2010,0.9930875576036866,0.9806094182825484,1.0,434.0,21.0,share,MEASURED,secondary by year
+A1,blind_share_year_2011,0.9827160493827161,0.9677401974416018,0.9951465083635513,405.0,20.0,share,MEASURED,secondary by year
+A1,blind_share_year_2012,0.9936842105263158,0.9880940523619807,1.0,475.0,19.0,share,MEASURED,secondary by year
+A1,blind_share_year_2013,0.9649122807017544,0.9383106862273529,0.989535473875414,228.0,16.0,share,MEASURED,secondary by year
+A1,blind_share_year_2014,0.9757575757575757,0.956514945652174,1.0,165.0,9.0,share,MEASURED,secondary by year
+A1,blind_share_year_2015,0.9747899159663865,0.9495798319327731,0.995306794470527,238.0,12.0,share,MEASURED,secondary by year
+A1,blind_share_year_2016,0.975669099756691,0.9528294929593143,0.9912293451652386,411.0,16.0,share,MEASURED,secondary by year
+A1,blind_share_year_2017,0.9773242630385488,0.965034605312383,0.9904773188896412,441.0,18.0,share,MEASURED,secondary by year
+A1,blind_share_year_2018,0.9682926829268292,0.952485994397759,0.9833333333333333,410.0,16.0,share,MEASURED,secondary by year
+A1,blind_share_year_2019,0.9850299401197605,0.9729709378052752,0.9968466504692675,334.0,20.0,share,MEASURED,secondary by year
+A1,blind_share_year_2020,0.9492063492063492,0.9247511332458548,0.9695024077046549,630.0,31.0,share,MEASURED,secondary by year
+A1,blind_share_year_2021,0.9631449631449631,0.9414744961512664,0.9839576477444125,407.0,21.0,share,MEASURED,secondary by year
+A1,blind_share_year_2022,0.9728813559322034,0.9484092775041051,0.993356031770478,295.0,16.0,share,MEASURED,secondary by year
+A1,blind_share_year_2023,0.9602510460251046,0.9415883912632573,0.9787245335863034,478.0,21.0,share,MEASURED,secondary by year
+A1,blind_share_year_2024,0.9464788732394366,0.9025591715976331,0.9814863292611984,355.0,18.0,share,MEASURED,secondary by year
+A1,covered_share_by_Argo,0.02138100245355766,,,5706.0,,share,MEASURED,share of track points with at least one profile from this source
+A1,covered_share_by_Glider (IOOS DAC),0.006133894146512443,,,5706.0,,share,MEASURED,share of track points with at least one profile from this source
+A1,covered_share_by_WOD CTD,0.0,,,5706.0,,share,MEASURED,share of track points with at least one profile from this source
+A1,covered_share_by_WOD XBT/AXBT,0.0008762705923589204,,,5706.0,,share,MEASURED,share of track points with at least one profile from this source
+A1,covered_share_by_WOD glider,0.0001752541184717841,,,5706.0,,share,MEASURED,share of track points with at least one profile from this source
+A1,covered_share_by_WOD moored buoy,0.0,,,5706.0,,share,MEASURED,share of track points with at least one profile from this source
+A1,satellite_sst_surface_availability,1.0,,,,,share,PUBLISHED-DERIVED,PUBLISHED-DERIVED: gap-filled satellite SST analyses (e.g. MUR) give a surface value at every point by construction; surface only

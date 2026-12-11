@@ -1,0 +1,11 @@
+experiment,metric,value,ci_lo,ci_hi,n,n_clusters,unit,evidence_class,note
+C2,entries,13.0,,,,,count,SIMULATED,
+C2,storms,12.0,,,,,count,SIMULATED,
+C2,eligible_storms_october_rule,74.0,,,,,count,SIMULATED,
+C2,share_of_eligible_storms_seen,0.16216216216216217,,,,,share,SIMULATED,
+C2,entries_per_season_mean,2.6,,,,,count,SIMULATED,
+C2,pooled_reduction_HOLD16,0.3178443007977344,,,,,share,SIMULATED,
+C2,season_reduction_HOLD16,0.30560011608081294,,,,1.0,share,SIMULATED,season 2019; 1 of 1 better
+C2,season_reduction_HOLD16,0.2960500080495031,0.14962314855151088,0.40520290658061253,,7.0,share,SIMULATED,season 2020; 6 of 7 better
+C2,season_reduction_HOLD16,0.3785031818186191,0.32020311956974534,0.4009595285864429,,3.0,share,SIMULATED,season 2021; 3 of 3 better
+C2,season_reduction_HOLD16,0.4239623842831537,,,,2.0,share,SIMULATED,season 2022; 2 of 2 better

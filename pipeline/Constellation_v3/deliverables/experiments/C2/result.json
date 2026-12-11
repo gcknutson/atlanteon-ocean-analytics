@@ -1,0 +1,53 @@
+{
+  "experiment": "C2",
+  "evidence": "SIMULATED nodes on MODELED ocean; DESCRIPTIVE",
+  "fields": [
+    "R2 Gulf of Mexico",
+    "RC Caribbean"
+  ],
+  "seasons": "2019 to 2023",
+  "entries": 13,
+  "storms": 12,
+  "eligible_storms_october_rule": 74,
+  "share_of_eligible_storms_seen": 0.16216216216216217,
+  "entries_per_season_mean": 2.6,
+  "pooled_reduction_HOLD16": 0.3178443007977344,
+  "per_season": [
+    {
+      "season": 2019,
+      "entries": 1,
+      "storms": 1,
+      "reduction_HOLD16": 0.30560011608081294,
+      "ci_lo": NaN,
+      "ci_hi": NaN,
+      "entries_better": 1
+    },
+    {
+      "season": 2020,
+      "entries": 7,
+      "storms": 7,
+      "reduction_HOLD16": 0.2960500080495031,
+      "ci_lo": 0.14962314855151088,
+      "ci_hi": 0.40520290658061253,
+      "entries_better": 6
+    },
+    {
+      "season": 2021,
+      "entries": 3,
+      "storms": 2,
+      "reduction_HOLD16": 0.3785031818186191,
+      "ci_lo": 0.32020311956974534,
+      "ci_hi": 0.4009595285864429,
+      "entries_better": 3
+    },
+    {
+      "season": 2022,
+      "entries": 2,
+      "storms": 2,
+      "reduction_HOLD16": 0.4239623842831537,
+      "ci_lo": NaN,
+      "ci_hi": NaN,
+      "entries_better": 2
+    }
+  ]
+}

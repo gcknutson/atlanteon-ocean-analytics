@@ -1,0 +1,402 @@
+{
+ "n_track_points": {
+  "value": 5706.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_storms": {
+  "value": 274.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_ri_onsets": {
+  "value": 91.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_profiles_used": {
+  "value": 1310915.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_profiles_Argo": {
+  "value": 335594.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_profiles_Glider (IOOS DAC)": {
+  "value": 636369.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_profiles_WOD CTD": {
+  "value": 46033.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_profiles_WOD XBT/AXBT": {
+  "value": 58274.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_profiles_WOD glider": {
+  "value": 137136.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_profiles_WOD moored buoy": {
+  "value": 78187.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "n_profiles_WOD profiling float": {
+  "value": 19322.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ },
+ "blind_share_track_points_50km_48h": {
+  "value": 0.9463722397476341,
+  "ci": [
+   0.9352940394180386,
+   0.9563012393384327
+  ],
+  "n": 5706.0
+ },
+ "blind_share_ri_onsets_50km_48h": {
+  "value": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "n": 91.0
+ },
+ "blind_share_track_points_over_water_50km_48h": {
+  "value": 0.9420262307546093,
+  "ci": [
+   0.9301130993411542,
+   0.9531432870319142
+  ],
+  "n": 5261.0
+ },
+ "blind_share_track_points_25km_48h": {
+  "value": 0.9837013669821241,
+  "ci": [
+   0.9791366979994041,
+   0.9879186800561669
+  ],
+  "n": 5706.0
+ },
+ "blind_share_ri_onsets_25km_48h": {
+  "value": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "n": 91.0
+ },
+ "blind_share_track_points_100km_48h": {
+  "value": 0.8554153522607781,
+  "ci": [
+   0.8386937846787155,
+   0.8729747681425803
+  ],
+  "n": 5706.0
+ },
+ "blind_share_ri_onsets_100km_48h": {
+  "value": 0.9120879120879121,
+  "ci": [
+   0.8526226076555024,
+   0.9666666666666667
+  ],
+  "n": 91.0
+ },
+ "blind_share_track_points_50km_24h": {
+  "value": 0.9600420609884333,
+  "ci": [
+   0.9495922004778216,
+   0.9698890349943105
+  ],
+  "n": 5706.0
+ },
+ "blind_share_ri_onsets_50km_24h": {
+  "value": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "n": 91.0
+ },
+ "blind_share_track_points_50km_72h": {
+  "value": 0.9339291973361374,
+  "ci": [
+   0.9230621857646385,
+   0.9440372140002006
+  ],
+  "n": 5706.0
+ },
+ "blind_share_ri_onsets_50km_72h": {
+  "value": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "n": 91.0
+ },
+ "blind_share_region_Caribbean": {
+  "value": 0.9129213483146067,
+  "ci": [
+   0.8755716199702596,
+   0.9441355528029862
+  ],
+  "n": 712.0
+ },
+ "blind_share_region_Gulf of Mexico": {
+  "value": 0.919953596287703,
+  "ci": [
+   0.895292974209122,
+   0.9430051813471503
+  ],
+  "n": 862.0
+ },
+ "blind_share_region_Main Development Region": {
+  "value": 0.9584964761158966,
+  "ci": [
+   0.943865899964429,
+   0.9718437455001099
+  ],
+  "n": 1277.0
+ },
+ "blind_share_region_Other": {
+  "value": 0.9851190476190477,
+  "ci": [
+   0.9771356079195246,
+   0.9924244017126692
+  ],
+  "n": 1008.0
+ },
+ "blind_share_region_Western Atlantic and US East Coast": {
+  "value": 0.9420682187330807,
+  "ci": [
+   0.9249450427297604,
+   0.9580469233945902
+  ],
+  "n": 1847.0
+ },
+ "blind_share_year_2010": {
+  "value": 0.988479262672811,
+  "ci": [
+   0.9747894341222727,
+   1.0
+  ],
+  "n": 434.0
+ },
+ "blind_share_year_2011": {
+  "value": 0.9679012345679012,
+  "ci": [
+   0.9515145861601085,
+   0.9824583278645491
+  ],
+  "n": 405.0
+ },
+ "blind_share_year_2012": {
+  "value": 0.9410526315789474,
+  "ci": [
+   0.8828136505239309,
+   0.986488431809929
+  ],
+  "n": 475.0
+ },
+ "blind_share_year_2013": {
+  "value": 0.9517543859649122,
+  "ci": [
+   0.923062015503876,
+   0.9777802359882005
+  ],
+  "n": 228.0
+ },
+ "blind_share_year_2014": {
+  "value": 0.8727272727272727,
+  "ci": [
+   0.7341040462427746,
+   0.9699266917293233
+  ],
+  "n": 165.0
+ },
+ "blind_share_year_2015": {
+  "value": 0.9117647058823529,
+  "ci": [
+   0.8341260162601626,
+   0.975609756097561
+  ],
+  "n": 238.0
+ },
+ "blind_share_year_2016": {
+  "value": 0.9708029197080292,
+  "ci": [
+   0.949677573441605,
+   0.9853383152406922
+  ],
+  "n": 411.0
+ },
+ "blind_share_year_2017": {
+  "value": 0.9410430839002267,
+  "ci": [
+   0.9149299280840864,
+   0.9705882352941176
+  ],
+  "n": 441.0
+ },
+ "blind_share_year_2018": {
+  "value": 0.9609756097560975,
+  "ci": [
+   0.9353448275862069,
+   0.9833333333333333
+  ],
+  "n": 410.0
+ },
+ "blind_share_year_2019": {
+  "value": 0.9730538922155688,
+  "ci": [
+   0.9444407603890362,
+   0.9968466504692675
+  ],
+  "n": 334.0
+ },
+ "blind_share_year_2020": {
+  "value": 0.9238095238095239,
+  "ci": [
+   0.8956197830393973,
+   0.9502450817823648
+  ],
+  "n": 630.0
+ },
+ "blind_share_year_2021": {
+  "value": 0.9606879606879607,
+  "ci": [
+   0.939848753829017,
+   0.9808187735525865
+  ],
+  "n": 407.0
+ },
+ "blind_share_year_2022": {
+  "value": 0.9186440677966101,
+  "ci": [
+   0.8651875005646247,
+   0.9677442935295227
+  ],
+  "n": 295.0
+ },
+ "blind_share_year_2023": {
+  "value": 0.9225941422594143,
+  "ci": [
+   0.8753691408890691,
+   0.9599177215189874
+  ],
+  "n": 478.0
+ },
+ "blind_share_year_2024": {
+  "value": 0.9464788732394366,
+  "ci": [
+   0.9025591715976331,
+   0.9814863292611984
+  ],
+  "n": 355.0
+ },
+ "covered_share_by_Argo": {
+  "value": 0.02138100245355766,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": 5706.0
+ },
+ "covered_share_by_Glider (IOOS DAC)": {
+  "value": 0.006133894146512443,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": 5706.0
+ },
+ "covered_share_by_WOD CTD": {
+  "value": 0.0001752541184717841,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": 5706.0
+ },
+ "covered_share_by_WOD XBT/AXBT": {
+  "value": 0.023834560112162635,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": 5706.0
+ },
+ "covered_share_by_WOD glider": {
+  "value": 0.0007010164738871364,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": 5706.0
+ },
+ "covered_share_by_WOD moored buoy": {
+  "value": 0.001927795303189625,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": 5706.0
+ },
+ "covered_share_by_WOD profiling float": {
+  "value": 0.0014020329477742728,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": 5706.0
+ },
+ "satellite_sst_surface_availability": {
+  "value": 1.0,
+  "ci": [
+   NaN,
+   NaN
+  ],
+  "n": NaN
+ }
+}
