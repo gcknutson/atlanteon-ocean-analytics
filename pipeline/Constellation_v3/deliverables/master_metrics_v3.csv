@@ -972,6 +972,32 @@ v2 (carried forward),4B,tchp_mae_diff_ci95_lo,2.35,,,,,,MODELED,,Constellation_v
 v2 (carried forward),4B,tchp_mae_diff_ci95_hi,7.18,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,Fiona2022,,,
 v2 (carried forward),4B,decision,WORSE (single case),,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,Fiona2022,,,
 v2 (carried forward),4B,forecast_skill,NOT_EVALUABLE,,,,,,NOT_EVALUABLE,,Constellation_v2/deliverables/master_metrics.csv,Fiona2022,,,
+v2 (carried forward),5,n_windows,149,,,,,count,MEASURED,,Constellation_v2/deliverables/master_metrics.csv,S5,,,
+v2 (carried forward),5,n_pairs_valid,1248,,,,,count,MEASURED,,Constellation_v2/deliverables/master_metrics.csv,S5,,,1937.0
+v2 (carried forward),5,mean_bartlett_gps_point,0.1183,,,,,,MODELED,PRIMARY E5-P,Constellation_v2/deliverables/master_metrics.csv,S5,M1_insitu,,1248.0
+v2 (carried forward),5,mean_bartlett_gps_point,0.1126,,,,,,MODELED,PRIMARY E5-P,Constellation_v2/deliverables/master_metrics.csv,S5,M2_climatology,,1248.0
+v2 (carried forward),5,mean_bartlett_gps_point,0.1168,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M0_isovelocity,,1248.0
+v2 (carried forward),5,mean_bartlett_gps_point,0.1191,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M1s_insitu_linear,,1248.0
+v2 (carried forward),5,insitu_minus_climatology_gps_point,0.0058,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,,,
+v2 (carried forward),5,ci95_lo,-0.0083,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,,,
+v2 (carried forward),5,ci95_hi,0.0186,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,,,
+v2 (carried forward),5,decision,NO ESTABLISHED IMPROVEMENT,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,,,
+v2 (carried forward),5,insitu_minus_isovelocity_gps_point,0.0015,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,,,
+v2 (carried forward),5,localisation_median_range_err_m,2615.3851,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M0_isovelocity,,135.0
+v2 (carried forward),5,localisation_median_depth_err_m,134.0,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M0_isovelocity,,135.0
+v2 (carried forward),5,localisation_share_correct,0.0,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M0_isovelocity,,135.0
+v2 (carried forward),5,localisation_median_range_err_m,1315.6635,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M1_insitu,,135.0
+v2 (carried forward),5,localisation_median_depth_err_m,14.0,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M1_insitu,,135.0
+v2 (carried forward),5,localisation_share_correct,0.0519,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M1_insitu,,135.0
+v2 (carried forward),5,localisation_median_range_err_m,2042.16,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M2_climatology,,135.0
+v2 (carried forward),5,localisation_median_depth_err_m,14.0,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M2_climatology,,135.0
+v2 (carried forward),5,localisation_share_correct,0.0667,,,,,,MODELED,,Constellation_v2/deliverables/master_metrics.csv,S5,M2_climatology,,135.0
+v2 (carried forward),5,mean_best_bartlett_near_gps,0.4175,,,,,,MODELED,EXPLORATORY E5-X1 (D9),Constellation_v2/deliverables/master_metrics.csv,S5,M1_insitu,,1248.0
+v2 (carried forward),5,mean_best_bartlett_near_gps,0.394,,,,,,MODELED,EXPLORATORY E5-X1 (D9),Constellation_v2/deliverables/master_metrics.csv,S5,M2_climatology,,1248.0
+v2 (carried forward),5,mean_best_bartlett_near_gps,0.4041,,,,,,MODELED,EXPLORATORY E5-X1 (D9),Constellation_v2/deliverables/master_metrics.csv,S5,M0_isovelocity,,1248.0
+v2 (carried forward),5,exploratory_insitu_minus_climatology,0.0235,,,,,,MODELED,CI +0.0063 to +0.0433; EXPLORATORY,Constellation_v2/deliverables/master_metrics.csv,S5,,,
+v2 (carried forward),5,exploratory_insitu_minus_isovelocity,0.0134,,,,,,MODELED,CI -0.0024 to +0.0290; EXPLORATORY,Constellation_v2/deliverables/master_metrics.csv,S5,,,
+v2 (carried forward),5,exploratory_climatology_minus_isovelocity,-0.0101,,,,,,MODELED,CI -0.0310 to +0.0124; EXPLORATORY,Constellation_v2/deliverables/master_metrics.csv,S5,,,
 v2 (carried forward),6,rmse_c,0.728,,,,,m/s,SIMULATED,PRIMARY E6-P,Constellation_v2/deliverables/master_metrics.csv,,F1_500m_every12h,,609.0
 v2 (carried forward),6,rmse_c_fiona_window,0.763,,,,,m/s,SIMULATED,,Constellation_v2/deliverables/master_metrics.csv,,F1_500m_every12h,,
 v2 (carried forward),6,rmse_c_retrospective,0.599,,,,,m/s,SIMULATED,,Constellation_v2/deliverables/master_metrics.csv,,F1_500m_every12h,,

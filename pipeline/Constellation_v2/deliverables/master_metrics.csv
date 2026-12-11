@@ -494,6 +494,32 @@ experiment,metric,encounter,subset,value,numerator,denominator,unit,evidence_cla
 4B,tchp_mae_diff_ci95_hi,Fiona2022,,7.18,,,,MODELED,
 4B,decision,Fiona2022,,WORSE (single case),,,,MODELED,
 4B,forecast_skill,Fiona2022,,NOT_EVALUABLE,,,,NOT_EVALUABLE,
+5,n_windows,S5,,149,,,count,MEASURED,
+5,n_pairs_valid,S5,,1248,,1937.0,count,MEASURED,
+5,mean_bartlett_gps_point,S5,M1_insitu,0.1183,,1248.0,,MODELED,PRIMARY E5-P
+5,mean_bartlett_gps_point,S5,M2_climatology,0.1126,,1248.0,,MODELED,PRIMARY E5-P
+5,mean_bartlett_gps_point,S5,M0_isovelocity,0.1168,,1248.0,,MODELED,
+5,mean_bartlett_gps_point,S5,M1s_insitu_linear,0.1191,,1248.0,,MODELED,
+5,insitu_minus_climatology_gps_point,S5,,0.0058,,,,MODELED,
+5,ci95_lo,S5,,-0.0083,,,,MODELED,
+5,ci95_hi,S5,,0.0186,,,,MODELED,
+5,decision,S5,,NO ESTABLISHED IMPROVEMENT,,,,MODELED,
+5,insitu_minus_isovelocity_gps_point,S5,,0.0015,,,,MODELED,
+5,localisation_median_range_err_m,S5,M0_isovelocity,2615.3851,,135.0,,MODELED,
+5,localisation_median_depth_err_m,S5,M0_isovelocity,134.0,,135.0,,MODELED,
+5,localisation_share_correct,S5,M0_isovelocity,0.0,,135.0,,MODELED,
+5,localisation_median_range_err_m,S5,M1_insitu,1315.6635,,135.0,,MODELED,
+5,localisation_median_depth_err_m,S5,M1_insitu,14.0,,135.0,,MODELED,
+5,localisation_share_correct,S5,M1_insitu,0.0519,,135.0,,MODELED,
+5,localisation_median_range_err_m,S5,M2_climatology,2042.16,,135.0,,MODELED,
+5,localisation_median_depth_err_m,S5,M2_climatology,14.0,,135.0,,MODELED,
+5,localisation_share_correct,S5,M2_climatology,0.0667,,135.0,,MODELED,
+5,mean_best_bartlett_near_gps,S5,M1_insitu,0.4175,,1248.0,,MODELED,EXPLORATORY E5-X1 (D9)
+5,mean_best_bartlett_near_gps,S5,M2_climatology,0.394,,1248.0,,MODELED,EXPLORATORY E5-X1 (D9)
+5,mean_best_bartlett_near_gps,S5,M0_isovelocity,0.4041,,1248.0,,MODELED,EXPLORATORY E5-X1 (D9)
+5,exploratory_insitu_minus_climatology,S5,,0.0235,,,,MODELED,CI +0.0063 to +0.0433; EXPLORATORY
+5,exploratory_insitu_minus_isovelocity,S5,,0.0134,,,,MODELED,CI -0.0024 to +0.0290; EXPLORATORY
+5,exploratory_climatology_minus_isovelocity,S5,,-0.0101,,,,MODELED,CI -0.0310 to +0.0124; EXPLORATORY
 6,rmse_c,,F1_500m_every12h,0.728,,609.0,m/s,SIMULATED,PRIMARY E6-P
 6,rmse_c_fiona_window,,F1_500m_every12h,0.763,,,m/s,SIMULATED,
 6,rmse_c_retrospective,,F1_500m_every12h,0.599,,,m/s,SIMULATED,

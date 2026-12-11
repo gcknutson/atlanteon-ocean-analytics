@@ -1,0 +1,74 @@
+{
+  "experiment": "5",
+  "event": "SWellEx-96 S5",
+  "n_windows": 149,
+  "n_pairs_total": 1937,
+  "n_pairs_valid": 1248,
+  "n_pairs_scored": 1248,
+  "valid_by_tone": {
+    "49": 0.483,
+    "64": 0.503,
+    "79": 0.45,
+    "94": 0.456,
+    "112": 0.671,
+    "130": 0.658,
+    "148": 0.617,
+    "166": 0.53,
+    "201": 0.51,
+    "235": 0.819,
+    "283": 0.886,
+    "338": 0.893,
+    "388": 0.899
+  },
+  "profiles": {
+    "ctd_max_depth": 164.0,
+    "ctd_gradient_below": 0.004683972125424325,
+    "woa_valid_to_m": 217.0
+  },
+  "mean_bartlett_true": {
+    "M1_insitu": 0.11832871081677573,
+    "M2_climatology": 0.1125730108895656,
+    "M0_isovelocity": 0.11684595921583,
+    "M1s_insitu_linear": 0.11910566784896477
+  },
+  "primary": {
+    "endpoint": "mean Bartlett at true source position, M1 in-situ minus M2 climatology",
+    "diff": 0.005755699927210132,
+    "ci95": [
+      -0.008285377443243685,
+      0.018629999085921858
+    ],
+    "decision": "NO ESTABLISHED IMPROVEMENT"
+  },
+  "insitu_vs_isovelocity": {
+    "diff": 0.0014827516009457192,
+    "ci95": [
+      -0.009105413603898273,
+      0.01292728463946499
+    ]
+  },
+  "localisation": [
+    {
+      "arm": "M0_isovelocity",
+      "windows": 135,
+      "median_range_err_m": 2615.3851,
+      "median_depth_err_m": 134.0,
+      "share_correct": 0.0
+    },
+    {
+      "arm": "M1_insitu",
+      "windows": 135,
+      "median_range_err_m": 1315.6635,
+      "median_depth_err_m": 14.0,
+      "share_correct": 0.0519
+    },
+    {
+      "arm": "M2_climatology",
+      "windows": 135,
+      "median_range_err_m": 2042.16,
+      "median_depth_err_m": 14.0,
+      "share_correct": 0.0667
+    }
+  ],
+  "seed": 20261029
+}

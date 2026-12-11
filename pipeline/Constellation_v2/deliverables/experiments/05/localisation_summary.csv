@@ -1,0 +1,4 @@
+arm,windows,median_range_err_m,median_depth_err_m,share_correct
+M0_isovelocity,135,2615.3851,134.0,0.0
+M1_insitu,135,1315.6635,14.0,0.0519
+M2_climatology,135,2042.16,14.0,0.0667

@@ -12,4 +12,4 @@
 | Copernicus Marine GLORYS12V1 | B2, B4, C2, X1; report map land outline | Copernicus Marine licence, free with attribution; cite doi 10.48670/moi-00021 | Yes, with the Copernicus attribution line |
 | Cited cost sources (C1_cost_inputs.csv) | C1 | Public documents, cited by reference only | Yes, as cited ranges |
 
-v2 Exp 5 (SWellEx-96 acoustic data, Scripps) is omitted from this public repository, including its rows in the metrics tables; it is not used in any v3 figure, video or slide. No third-party imagery or footage is used: all pictures are drawn from the data above.
+v2 Exp 5 uses the SWellEx-96 acoustic recordings, a proprietary Scripps Institution of Oceanography dataset. Scripps permits stating that the data were used and publishing the derived results, which are included here. The raw recordings are not redistributed and no source link is given. It is not used in any v3 figure, video or slide. No third-party imagery or footage is used: all pictures are drawn from the data above.

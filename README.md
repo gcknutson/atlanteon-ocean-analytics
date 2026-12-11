@@ -67,6 +67,7 @@ Ideas that did not work were reported as such. For example, B4 tested whether th
 | B1 | Floats drift | Argo floats were a median 172 km from deployment after 90 days | Measured |
 | B2 | Hold vs drift | Held sensors cut error 30.5% against the Navy analysis; drifting 9.3%. Holding was 23.4% better than drifting (15 of 17 passages) and beat all six drifting variants tested | Simulated, pre-registered |
 | X1 | Tolerance | Full gain within about 25 km of station; 90% within 48 km; half beyond about 116 km | Simulated, exploratory |
+| V2-5 | Acoustic prediction (earlier study) | On a real 1996 shallow-water array experiment, using the measured sound-speed profile gave no established improvement at the pre-registered endpoint (+0.006, CI -0.008 to +0.019). A post hoc analysis allowing for source-position uncertainty showed a small, consistent gain (+0.024, CI +0.006 to +0.043), below the pre-registered bar. Not an ATLANTEON measurement | Modeled; exploratory part labelled |
 | C1 | Cost | Gliders cost 3.7 to 10.8 times as much for the same gain | Modeled |
 
 The full methods, statistics and limitations are in the [technical report](report/ATLANTEON_TR-2026-01_Holding_Station_Where_Storms_Grow.pdf).
@@ -122,9 +123,10 @@ All inputs are public; each remains under its original licence.
 | PIRATA moorings (NOAA PMEL) | [pmel.noaa.gov](https://www.pmel.noaa.gov/gtmba/) |
 | Navy GOFS 3.1 HYCOM + NCODA analysis | [hycom.org](https://www.hycom.org/data/glby0pt08/expt-93pt0) |
 | Copernicus Marine GLORYS12V1 reanalysis | [doi:10.48670/moi-00021](https://doi.org/10.48670/moi-00021) |
-| SWellEx-96 shallow-water acoustic experiment (Scripps Institution of Oceanography), used in an earlier acoustic study (v2 Exp 5) | label only, no link |
+| SWellEx-96 shallow-water acoustic experiment (Scripps Institution of Oceanography): proprietary dataset, used with permission; raw data not redistributed, no link | Proprietary |
+| World Ocean Atlas 2023 climatology (NOAA NCEI), used in the acoustic study | [ncei.noaa.gov](https://www.ncei.noaa.gov/products/world-ocean-atlas) |
 
-The SWellEx-96 data and the results derived from it are not redistributed in this repository. They are listed only to document that the dataset was used in earlier work.
+The SWellEx-96 recordings are a proprietary Scripps dataset. They were used with Scripps' permission to state that the data were used and to publish the derived results (v2 Experiment 5, in `pipeline/Constellation_v2/deliverables/experiments/05/`). The raw recordings are not included here.
 
 Generated using E.U. Copernicus Marine Service Information (doi:10.48670/moi-00021).
 

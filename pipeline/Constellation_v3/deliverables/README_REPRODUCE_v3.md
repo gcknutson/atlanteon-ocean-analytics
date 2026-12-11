@@ -27,7 +27,7 @@ Caption burn used for both cuts: `ffmpeg -i <cut>_picture.mp4 -vf "subtitles=cap
 
 ## Number tracing
 
-Public-repository note: the 26 v2 Exp 5 rows (SWellEx-96 acoustic data) are removed from both metrics tables here, so `master_metrics_v3.csv` has 1,381 rows instead of 1,407.
+Public-repository note: the v2 Exp 5 rows (SWellEx-96, proprietary Scripps data used with permission) are included in the metrics tables. The raw recordings are not redistributed, so Exp 5 cannot be re-run from this repository alone.
 
 
 Every number in the report, dashboard, video and slide comes from `master_metrics_v3.csv`. The video logs each on-screen number and its row in `video/video_numbers.csv`; the slide in `slide/slide_numbers.csv`. Sentences that may and may not be claimed are in `claims_ledger_v3.csv`.
