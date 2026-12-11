@@ -122,6 +122,9 @@ All inputs are public; each remains under its original licence.
 | PIRATA moorings (NOAA PMEL) | [pmel.noaa.gov](https://www.pmel.noaa.gov/gtmba/) |
 | Navy GOFS 3.1 HYCOM + NCODA analysis | [hycom.org](https://www.hycom.org/data/glby0pt08/expt-93pt0) |
 | Copernicus Marine GLORYS12V1 reanalysis | [doi:10.48670/moi-00021](https://doi.org/10.48670/moi-00021) |
+| SWellEx-96 shallow-water acoustic experiment (Scripps Institution of Oceanography), used in an earlier acoustic study (v2 Exp 5) | label only, no link |
+
+The SWellEx-96 data and the results derived from it are not redistributed in this repository. They are listed only to document that the dataset was used in earlier work.
 
 Generated using E.U. Copernicus Marine Service Information (doi:10.48670/moi-00021).
 
